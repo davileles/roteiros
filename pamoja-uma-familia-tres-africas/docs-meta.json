@@ -117,13 +117,8 @@
     "reservaId": "RES-1795636829940",
     "idx": 0
   },
-  "_extraCards": [
-    {
-      "docId": "doc_extra_1796159500434",
-      "icon": "📄",
-      "titulo": "Passaporte_Neto",
-      "meta": "Adicionado manualmente",
-      "badge": ""
-    }
+  "_extraCards": [],
+  "_deletedCards": [
+    "doc_extra_1796159500434"
   ]
 }
