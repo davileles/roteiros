@@ -117,7 +117,15 @@
     "reservaId": "RES-1795636829940",
     "idx": 0
   },
-  "_extraCards": [],
+  "_extraCards": [
+    {
+      "docId": "doc_extra_1796398501530",
+      "icon": "📄",
+      "titulo": "Seguros",
+      "meta": "Adicionado manualmente",
+      "badge": ""
+    }
+  ],
   "_deletedCards": [
     "doc_extra_1796159500434"
   ],
