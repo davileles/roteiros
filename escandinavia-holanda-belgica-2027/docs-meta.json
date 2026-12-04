@@ -79,6 +79,16 @@
     "RES-1790712006177_0:08e7d52d26",
     "RES-1790712279903_0:6df2a1de5a",
     "RES-1791244124066_0:110cb53b33",
-    "RES-1796156175265_0:ffee7bb15b"
-  ]
+    "RES-1796156175265_0:ffee7bb15b",
+    "RES-1796161738568_0:dc5dc387ca"
+  ],
+  "embarque-prg-arn_1796377921833.png": {
+    "nome": "Captura de Tela 2026-12-01 às 18.47.36.png",
+    "tipo": "png",
+    "mediaType": "image/png",
+    "uploadEm": "2026-12-04T09:52:03.559Z",
+    "origem": "reserva",
+    "reservaId": "RES-1796161738568",
+    "idx": 0
+  }
 }
