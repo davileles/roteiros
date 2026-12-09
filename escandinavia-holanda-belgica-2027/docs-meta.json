@@ -80,7 +80,8 @@
     "RES-1790712279903_0:6df2a1de5a",
     "RES-1791244124066_0:110cb53b33",
     "RES-1796156175265_0:ffee7bb15b",
-    "RES-1796161738568_0:dc5dc387ca"
+    "RES-1796161738568_0:dc5dc387ca",
+    "RES-1796853139714_0:a34108a5c1"
   ],
   "embarque-prg-arn_1796377921833.png": {
     "nome": "Captura de Tela 2026-12-01 às 18.47.36.png",
@@ -90,5 +91,22 @@
     "origem": "reserva",
     "reservaId": "RES-1796161738568",
     "idx": 0
-  }
+  },
+  "doc_res_voo_1796853147627.pdf": {
+    "nome": "AZUL_YN2BVZ_QUEIROZ.pdf",
+    "tipo": "pdf",
+    "mediaType": "application/pdf",
+    "uploadEm": "2026-12-09T21:52:30.065Z",
+    "origem": "reserva",
+    "reservaId": "RES-1796853139714",
+    "idx": 0
+  },
+  "_extraCards": [
+    {
+      "icon": "✈️",
+      "titulo": "Passagens aéreas",
+      "meta": "Arquivos das reservas",
+      "docId": "doc_res_voo"
+    }
+  ]
 }
