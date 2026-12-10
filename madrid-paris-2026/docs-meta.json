@@ -15,7 +15,8 @@
     "RES-1795209905251_0:4779788f1e",
     "RES-1785015462878_0:da64ff3d6e",
     "RES-1792254031879_0:f9620f4b4d",
-    "RES-1795116381559_0:18bc3065f1"
+    "RES-1795116381559_0:18bc3065f1",
+    "RES-1794854113048_0:a31098f2c2"
   ],
   "doc_5_1795475900871.pdf": {
     "nome": "Trem Madrid - Toledo.pdf",
@@ -58,5 +59,14 @@
     "tipo": "pdf",
     "mediaType": "application/pdf",
     "uploadEm": "2026-11-24T10:40:52.340Z"
+  },
+  "doc_3_1796904631801.pdf": {
+    "nome": "www.hoteis.com-egti-7X6-J6Q-Y0NZ.pdf",
+    "tipo": "pdf",
+    "mediaType": "application/pdf",
+    "uploadEm": "2026-12-10T12:10:33.984Z",
+    "origem": "reserva",
+    "reservaId": "RES-1794854113048",
+    "idx": 0
   }
 }
