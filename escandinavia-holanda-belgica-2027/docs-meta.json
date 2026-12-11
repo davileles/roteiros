@@ -81,7 +81,8 @@
     "RES-1791244124066_0:110cb53b33",
     "RES-1796156175265_0:ffee7bb15b",
     "RES-1796161738568_0:dc5dc387ca",
-    "RES-1796853139714_0:a34108a5c1"
+    "RES-1796853139714_0:a34108a5c1",
+    "RES-1797008169794_0:0312f182a9"
   ],
   "embarque-prg-arn_1796377921833.png": {
     "nome": "Captura de Tela 2026-12-01 às 18.47.36.png",
@@ -108,5 +109,14 @@
       "meta": "Arquivos das reservas",
       "docId": "doc_res_voo"
     }
-  ]
+  ],
+  "embarque-cph-ams_1797008207708.png": {
+    "nome": "Oswaldo - Z8SUEU.png",
+    "tipo": "png",
+    "mediaType": "image/png",
+    "uploadEm": "2026-12-11T16:56:48.926Z",
+    "origem": "reserva",
+    "reservaId": "RES-1797008169794",
+    "idx": 0
+  }
 }
