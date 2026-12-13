@@ -176,6 +176,7 @@ const ROTEIRO_DATA = { ...dados do roteiro... };
       "titulo": "Chegada e Descanso",
       "resumo": "Texto storytelling do dia...",
       "energia": "Leve",
+      "imagem": { "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/.../1280px-....jpg", "legenda": "Ponto alto do dia", "credito": "Wikimedia Commons" },
       "atividades": [
         {
           "horario": "22:30",
@@ -215,6 +216,14 @@ const ROTEIRO_DATA = { ...dados do roteiro... };
 **Notas sobre `heroImage`:**
 - Prefira URLs públicas do Unsplash: `https://images.unsplash.com/photo-XXXX?w=1600&q=80`
 - Se o usuário fornecer imagem local, converta para `data:image/jpeg;base64,...` com qualidade 82 e largura máxima 1600px
+
+**Notas sobre `imagem` (foto do dia):**
+- Todo dia deve ter uma foto de um dos pontos altos do dia.
+- Use foto pública de uso livre — preferência Wikimedia Commons, miniatura de 1280px no formato `https://upload.wikimedia.org/wikipedia/commons/thumb/<a>/<ab>/<Arquivo>/1280px-<Arquivo>`.
+- `legenda`: curta, dizendo o que é o lugar.
+- `credito`: a fonte da foto (ex.: "Wikimedia Commons").
+- O campo é opcional: se a URL falhar, a foto some e o dia aparece normal.
+- Também aceita string simples com a URL (`"imagem": "https://..."`).
 
 **Notas sobre `documentos`:**
 - Cada card de documento suporta **múltiplos arquivos** — o usuário pode anexar quantos quiser por card
