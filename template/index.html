@@ -141,6 +141,11 @@ section.blk{padding-block:44px 8px;scroll-margin-top:calc(env(safe-area-inset-to
 .day-h .eyebrow{color:var(--gold-hi)}
 .day-h .h2{display:block;font-family:var(--serif);font-size:clamp(32px,8vw,46px);line-height:1.04;letter-spacing:-.01em;text-wrap:balance}
 .day-h .sum{display:block;color:var(--on-ink-muted);font-size:16px;line-height:1.5}
+.day-h .pic{display:block;position:relative;margin:2px 0 4px;border-radius:14px;overflow:hidden;aspect-ratio:16/9;background:var(--ink2)}
+.day-h .pic img{display:block;width:100%;height:100%;object-fit:cover}
+.day-h .pic .cap{position:absolute;left:0;right:0;bottom:0;padding:28px 14px 10px;font-size:12px;letter-spacing:.02em;color:var(--on-ink);background:linear-gradient(180deg,transparent,rgba(11,13,15,.82))}
+.day-h .pic .cr{display:block;font-size:10px;color:var(--on-ink-muted);margin-top:2px}
+@media(min-width:760px){.day-h .pic{aspect-ratio:21/9}}
 .day-h .row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
 .pill{font-size:13px;font-weight:600;padding:5px 11px;border:1px solid rgba(200,164,92,.45);color:var(--gold-pale)}
 .pill.solid{background:var(--gold-hi);color:var(--ink);border-color:var(--gold-hi)}
@@ -501,6 +506,18 @@ function renderServicos() {
 }
 
 /* ── Dia a dia ───────────────────────────────────────────────────────── */
+// Foto do dia (opcional): d.imagem = "url" ou { url, legenda, credito }
+function picHtml(d) {
+  const im = d.imagem;
+  if (!im) return '';
+  const o = typeof im === 'string' ? { url: im } : im;
+  const url = String(o.url || '').replace(/["\\\n\r<>]/g, '');
+  if (!/^https:\/\//i.test(url)) return '';
+  const leg = o.legenda ? noEmoji(txt(o.legenda)) : '';
+  const cr = o.credito ? noEmoji(txt(o.credito)) : '';
+  return '<span class="pic"><img src="' + url + '" alt="' + esc(leg || txt(d.titulo || '')) + '" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.parentNode.remove()">' +
+    (leg || cr ? '<span class="cap">' + esc(leg) + (cr ? '<span class="cr">Foto: ' + esc(cr) + '</span>' : '') + '</span>' : '') + '</span>';
+}
 function buildDayBlock(d) {
   let resumo = rich(d.resumo || '');
   let saida = '';
@@ -549,6 +566,7 @@ function buildDayBlock(d) {
   return '<section class="day' + (aberto ? ' open' : '') + '" id="day-' + esc(num) + '">' +
     '<button type="button" class="day-h" aria-expanded="' + aberto + '" aria-controls="day-' + esc(num) + '-c"><span class="wrap">' +
       '<span class="top"><span class="eyebrow">' + eyebrow + '</span><span class="chev" aria-hidden="true"></span></span>' +
+      picHtml(d) +
       '<span class="h2">' + titleHtml(d.titulo || ('Dia ' + num)) + '</span>' +
       (resumo ? '<span class="sum">' + resumo + '</span>' : '') +
       (pills ? '<span class="row">' + pills + '</span>' : '') +
