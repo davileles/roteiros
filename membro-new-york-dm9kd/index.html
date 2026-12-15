@@ -1,0 +1,922 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0,viewport-fit=cover"/>
+<title id="page-title">New York · Clube do Viajante</title>
+<link rel="canonical" href="https://roteiros.clubedoviajante.com.br/membro-new-york-dm9kd/"/>
+<meta name="description" content="Família com criança — Natal e Ano Novo em Manhattan"/>
+<meta property="og:type" content="website"/>
+<meta property="og:site_name" content="Clube do Viajante"/>
+<meta property="og:locale" content="pt_BR"/>
+<meta property="og:title" content="New York"/>
+<meta property="og:description" content="Família com criança — Natal e Ano Novo em Manhattan"/>
+<meta property="og:url" content="https://roteiros.clubedoviajante.com.br/membro-new-york-dm9kd/"/>
+<meta name="twitter:card" content="summary"/>
+<meta name="twitter:title" content="New York"/>
+<meta name="twitter:description" content="Família com criança — Natal e Ano Novo em Manhattan"/>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600;700&display=swap">
+<style>
+/* Modelo de roteiro · Travel Concierge / Clube do Viajante.
+   Layout: capa escura com foto escurecida; abertura de cada dia escura; conteúdo em creme,
+   coluna única de leitura pensada primeiro para o celular. */
+:root{
+  --ink:#0B0D0F; --ink2:#14171A;
+  --paper:#F4EFE7; --card:#FBF8F3;
+  --text:#14171A; --muted:#55524C; --line:rgba(20,23,26,.14);
+  --gold:#9A7B36; --gold-soft:rgba(154,123,54,.12);
+  --on-ink:#F4EFE7; --on-ink-muted:rgba(244,239,231,.74); --on-ink-line:rgba(244,239,231,.16);
+  --gold-hi:#C8A45C; --gold-pale:#E3C589;
+  --warn:#9A4A2E; --warn-soft:rgba(154,74,46,.10);
+  --ok:#3F6B45; --ok-soft:rgba(63,107,69,.10);
+  --serif:'Instrument Serif',Georgia,'Times New Roman',serif;
+  --sans:Manrope,system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --paper:#14171A; --card:#1B1F23; --text:#EFEAE1; --muted:#B4AEA4; --line:rgba(244,239,231,.14);
+  --gold:#D2B06B; --gold-soft:rgba(200,164,92,.12); --warn:#E08F6C; --warn-soft:rgba(224,143,108,.12);
+  --ok:#8CC394; --ok-soft:rgba(140,195,148,.12); color-scheme:dark}}
+:root[data-theme="dark"]{
+  --paper:#14171A; --card:#1B1F23; --text:#EFEAE1; --muted:#B4AEA4; --line:rgba(244,239,231,.14);
+  --gold:#D2B06B; --gold-soft:rgba(200,164,92,.12); --warn:#E08F6C; --warn-soft:rgba(224,143,108,.12);
+  --ok:#8CC394; --ok-soft:rgba(140,195,148,.12); color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--text);font-family:var(--sans);font-size:17px;line-height:1.55;font-weight:400;-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--ink2)}
+img{max-width:100%}
+[hidden]{display:none!important}
+.wrap{max-width:720px;margin:0 auto;padding-left:max(18px,env(safe-area-inset-left,0px));padding-right:max(18px,env(safe-area-inset-right,0px))}
+h1,h2,h3{text-wrap:balance;margin:0;font-weight:400}
+p{margin:0;text-wrap:pretty}
+a{color:inherit}
+b,strong{font-weight:600}
+.eyebrow{font-size:12px;letter-spacing:.26em;text-transform:uppercase;font-weight:600}
+.tnum{font-variant-numeric:tabular-nums}
+em.g{font-style:italic;color:var(--gold-hi)}
+:focus-visible{outline:2px solid var(--gold-hi);outline-offset:2px}
+button{font:inherit;color:inherit}
+
+/* ── Capa ── */
+.cover{position:relative;overflow:hidden;background-color:var(--ink);background-size:cover;background-position:center;color:var(--on-ink)}
+.cover::after{content:"";position:absolute;width:640px;height:640px;left:-220px;top:-260px;border-radius:50%;background:radial-gradient(circle,rgba(200,164,92,.18),transparent 62%);pointer-events:none}
+.cover .wrap{position:relative;z-index:1;padding-block:84px 40px;display:flex;flex-direction:column;gap:18px;min-height:min(520px,82vh);justify-content:flex-end}
+.brand{position:absolute;z-index:1;top:22px;left:0;right:0}
+.brand .wrap{min-height:0;padding-block:0;font-family:var(--serif);font-size:22px;color:var(--on-ink);display:block}
+.brand span,.foot-brand span{font-style:italic;color:var(--gold-hi)}
+.cover .eyebrow{color:var(--gold-hi);display:flex;align-items:center;gap:12px}
+.cover .eyebrow::before{content:"";width:40px;height:1px;background:var(--gold-hi);flex:none}
+.cover h1{font-family:var(--serif);font-size:clamp(52px,14vw,100px);line-height:.95;letter-spacing:-.02em}
+.cover .sub{font-size:19px;color:var(--on-ink-muted);max-width:30em}
+.facts{display:flex;flex-wrap:wrap;gap:8px;padding-top:18px;border-top:1px solid var(--on-ink-line)}
+.facts span{font-size:14px;font-weight:500;padding:5px 11px;border:1px solid rgba(200,164,92,.45);color:var(--on-ink);background:rgba(11,13,15,.35)}
+
+/* ── Barra de navegação ── */
+.bar{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--ink2);border-bottom:1px solid rgba(200,164,92,.25)}
+.bar .wrap{display:flex;gap:6px;overflow-x:auto;padding-block:9px;scrollbar-width:none}
+.bar .wrap::-webkit-scrollbar{display:none}
+.chip{flex:none;display:flex;flex-direction:column;align-items:center;justify-content:center;min-width:52px;min-height:46px;padding:5px 9px;border-radius:8px;text-decoration:none;color:var(--on-ink-muted);font-size:11px;letter-spacing:.06em;text-transform:uppercase;border:1px solid transparent}
+.chip b{font-size:17px;color:var(--on-ink);font-weight:600;letter-spacing:0;font-variant-numeric:tabular-nums}
+.chip.sec{font-weight:600;font-size:12px}
+.chip:hover,.chip.on{border-color:rgba(200,164,92,.55);color:var(--gold-pale)}
+.bar .sep{flex:none;width:1px;margin:8px 4px;background:var(--on-ink-line)}
+
+/* ── Seções ── */
+section.blk{padding-block:44px 8px;scroll-margin-top:calc(env(safe-area-inset-top,0px) + 66px)}
+.blk-h{display:flex;flex-direction:column;gap:8px;margin-bottom:22px}
+.blk-h .eyebrow{color:var(--gold)}
+.blk-h h2{font-family:var(--serif);font-size:clamp(34px,8vw,46px);line-height:1.05;letter-spacing:-.01em}
+.blk-h h2 em{font-style:italic;color:var(--gold)}
+
+.overview{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line)}
+.overview > div{background:var(--paper);padding:14px 16px;display:flex;flex-direction:column;gap:4px;min-width:0}
+.overview .lb{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:600}
+.overview .vl{font-weight:500;font-size:16px;overflow-wrap:anywhere}
+.overview .green .vl{color:var(--gold);font-family:var(--serif);font-size:24px;font-weight:400;line-height:1.1}
+.overview .coral{box-shadow:inset 2px 0 0 var(--gold)}
+.overview .coral .vl{font-weight:600}
+.overview > div:last-child:nth-child(odd){grid-column:1/-1}
+.note{margin-top:18px;font-size:15px;color:var(--muted);padding-left:14px;border-left:1px solid var(--gold)}
+
+/* Voos */
+.flights{display:flex;flex-direction:column;gap:12px}
+.leg-group{font-size:12px;letter-spacing:.2em;text-transform:uppercase;font-weight:700;color:var(--muted);margin-top:10px}
+.flight{background:var(--card);border:1px solid var(--line);padding:16px 18px;display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:6px 12px;align-items:start}
+.flight .meta{grid-column:1/-1;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:6px 10px;font-size:14px;color:var(--muted);padding-bottom:10px;border-bottom:1px solid var(--line);margin-bottom:6px}
+.flight .meta b{color:var(--text)}
+.ap{display:flex;flex-direction:column;min-width:0}
+.ap.r{text-align:right;align-items:flex-end}
+.ap .iata{font-size:30px;font-weight:700;letter-spacing:.02em;line-height:1}
+.ap .time{font-size:22px;font-weight:600;font-variant-numeric:tabular-nums;color:var(--gold)}
+.ap .time small{font-size:12px;color:var(--muted);font-weight:600}
+.ap .dt{font-size:13px;color:var(--muted);font-variant-numeric:tabular-nums}
+.ap .nm{font-size:13px;color:var(--muted);line-height:1.3}
+.arrow{color:var(--gold);font-size:20px;padding-top:4px}
+.flight .foot{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;margin-top:8px;padding-top:10px;border-top:1px solid var(--line);font-size:14px;color:var(--muted)}
+.code{display:inline-flex;flex-wrap:wrap;align-items:center;gap:8px;font-size:14px;color:var(--muted);max-width:100%}.code b{overflow-wrap:anywhere}
+.code b{font-size:17px;letter-spacing:.08em;color:var(--text);font-variant-numeric:tabular-nums}
+.copy{font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:5px 9px;border:1px solid var(--line);background:none;cursor:pointer;color:var(--gold)}
+.copy.ok{color:var(--ok);border-color:var(--ok)}
+.tag{display:inline-block;font-size:11px;letter-spacing:.12em;text-transform:uppercase;font-weight:700;padding:3px 8px;border:1px solid currentColor;white-space:nowrap}
+.tag.warn{color:var(--warn);background:var(--warn-soft)}
+.tag.gold{color:var(--gold);background:var(--gold-soft)}
+.tag.ok{color:var(--ok);background:var(--ok-soft)}
+
+/* Hospedagem */
+.stays{display:flex;flex-direction:column;border-top:1px solid var(--line)}
+.stay{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 18px;padding:16px 0;border-bottom:1px solid var(--line)}
+.stay .n{grid-row:span 3;font-family:var(--serif);font-size:40px;line-height:1;color:var(--gold);min-width:46px}
+.stay .n small{display:block;font-family:var(--sans);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.stay h3{font-size:17px;font-weight:600}
+.stay p{font-size:15px;color:var(--muted)}
+
+/* Reservas e serviços */
+.todo{display:flex;flex-direction:column;border-top:1px solid var(--line)}
+.todo > div{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 14px;padding:13px 0;border-bottom:1px solid var(--line)}
+.todo .tag{grid-row:1/span 2;grid-column:2;align-self:center}
+.todo .m{grid-column:1;font-size:15px;color:var(--muted)}
+
+/* ── Dias ── */
+.days-intro{padding-block:44px 0;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:12px}
+.days-intro .blk-h{margin:0}
+.all{font:600 14px/1 var(--sans);color:var(--gold);background:none;border:1px solid var(--gold);padding:11px 14px;cursor:pointer}
+.day{margin-top:14px;scroll-margin-top:calc(env(safe-area-inset-top,0px) + 64px)}
+.day-h{display:block;width:100%;border:0;text-align:left;font:inherit;cursor:pointer;background:var(--ink);color:var(--on-ink);padding:0}
+.day-h:hover{background:#111418}
+.day-h .wrap{padding-block:24px 22px;display:flex;flex-direction:column;gap:12px}
+.day-h .top{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.day-h .eyebrow{color:var(--gold-hi)}
+.day-h .h2{display:block;font-family:var(--serif);font-size:clamp(32px,8vw,46px);line-height:1.04;letter-spacing:-.01em;text-wrap:balance}
+.day-h .sum{display:block;color:var(--on-ink-muted);font-size:16px;line-height:1.5}
+.day-h .pic{display:block;position:relative;margin:2px 0 4px;border-radius:14px;overflow:hidden;aspect-ratio:16/9;background:var(--ink2)}
+.day-h .pic img{display:block;width:100%;height:100%;object-fit:cover}
+.day-h .pic .cap{position:absolute;left:0;right:0;bottom:0;padding:28px 14px 10px;font-size:12px;letter-spacing:.02em;color:var(--on-ink);background:linear-gradient(180deg,transparent,rgba(11,13,15,.82))}
+.day-h .pic .cr{display:block;font-size:10px;color:var(--on-ink-muted);margin-top:2px}
+@media(min-width:760px){.day-h .pic{aspect-ratio:21/9}}
+.day-h .row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.pill{font-size:13px;font-weight:600;padding:5px 11px;border:1px solid rgba(200,164,92,.45);color:var(--gold-pale)}
+.pill.solid{background:var(--gold-hi);color:var(--ink);border-color:var(--gold-hi)}
+.more{font-size:13px;color:var(--on-ink-muted);margin-left:auto}
+.chev{width:34px;height:34px;flex:none;border:1px solid rgba(200,164,92,.5);border-radius:50%;position:relative}
+.chev::after{content:"";position:absolute;left:50%;top:44%;width:8px;height:8px;border-right:1.5px solid var(--gold-hi);border-bottom:1.5px solid var(--gold-hi);transform:translate(-50%,-50%) rotate(45deg);transition:transform .2s}
+.day.open .chev::after{transform:translate(-50%,-25%) rotate(-135deg)}
+.day-c{padding-bottom:22px;border-bottom:1px solid var(--line)}
+.agenda{list-style:none;margin:0;padding:22px 0 0;display:flex;flex-direction:column}
+.act{display:grid;grid-template-columns:62px minmax(0,1fr);gap:0 16px;padding:16px 0;border-bottom:1px solid var(--line)}
+.act:last-child{border-bottom:0}
+.act .t{font-variant-numeric:tabular-nums;font-weight:700;font-size:16px;line-height:1.35}
+.act .t small{display:block;font-weight:500;font-size:13px;color:var(--muted)}
+.act h3{font-size:17px;font-weight:600;line-height:1.35}
+.act p,.act .d{font-size:16px;color:var(--muted);margin-top:4px}
+.tip{margin-top:10px;font-size:15px;padding:10px 12px;background:var(--gold-soft);border-left:2px solid var(--gold)}
+.tip::before{content:"Dica do concierge";display:block;font-size:11px;letter-spacing:.16em;text-transform:uppercase;font-weight:700;color:var(--gold);margin-bottom:2px}
+.nav{margin-top:12px;display:flex;flex-direction:column;gap:8px}
+.nav .dest{display:flex;align-items:center;gap:6px;font-size:13px;color:var(--muted);min-width:0}
+.nav .dest span{overflow-wrap:anywhere}
+.nav svg{width:14px;height:14px;fill:var(--gold);flex:none}
+.nbs{display:flex;flex-wrap:wrap;gap:6px}
+.nb{display:inline-flex;align-items:center;min-height:36px;padding:0 13px;font-size:14px;font-weight:600;text-decoration:none;color:var(--text);border:1px solid var(--line);background:var(--card)}
+.nb:hover{border-color:var(--gold);color:var(--gold)}
+.nb.waze{color:var(--gold);border-color:var(--gold)}
+.nav.c{margin-top:8px}
+.nav.c .nb{min-height:32px;padding:0 11px;font-size:13px}
+.subgrid{display:grid;grid-template-columns:minmax(0,1fr);gap:28px;margin-top:28px}
+@media (min-width:720px){.subgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.sub-h{font-size:12px;letter-spacing:.2em;text-transform:uppercase;font-weight:700;color:var(--gold);padding-bottom:8px;border-bottom:1px solid var(--gold);margin-bottom:6px}
+.moves{list-style:none;margin:0;padding:0}
+.moves li{font-size:15px;padding:10px 0;border-bottom:1px solid var(--line)}
+.costs{width:100%;border-collapse:collapse;font-size:15px}
+.costs td{padding:8px 0;border-bottom:1px solid var(--line);vertical-align:top}
+.costs td:last-child{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap;padding-left:12px;font-weight:500}
+.costs tr.total td{border-bottom:0;padding-top:12px;font-weight:700;font-size:17px}
+.costs tr.total td:last-child{color:var(--gold)}
+
+/* ── Documentos ── */
+.docs-help{font-size:15px;color:var(--muted);margin:-8px 0 18px}
+.docs{display:flex;flex-direction:column;border-top:1px solid var(--line)}
+.doc{padding:16px 0;border-bottom:1px solid var(--line);display:flex;flex-direction:column;gap:6px}
+.doc .h{display:flex;justify-content:space-between;gap:10px;align-items:flex-start}
+.doc .h b{font-size:17px}
+.doc .m{font-size:15px;color:var(--muted)}
+.files{display:flex;flex-direction:column;gap:6px;margin-top:4px}
+.file{display:flex;align-items:center;gap:10px;padding:8px 10px;background:var(--card);border:1px solid var(--line);font-size:15px;min-width:0}
+.file a{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-weight:600;text-decoration:none}
+.file a:hover{color:var(--gold)}
+.file svg{width:16px;height:16px;fill:var(--gold);flex:none}
+.x{flex:none;background:none;border:0;cursor:pointer;color:var(--muted);font-size:13px;font-weight:600;padding:4px 2px}
+.x:hover{color:var(--warn)}
+.ask{display:flex;flex-wrap:wrap;align-items:center;gap:8px;font-size:14px;padding:8px 10px;background:var(--warn-soft);border:1px solid var(--warn)}
+.ask span{flex:1 1 160px}
+.ask button,.addform button{font-size:13px;font-weight:700;padding:7px 12px;cursor:pointer;border:1px solid currentColor;background:none}
+.ask .yes{color:var(--warn)}
+.ask .no,.addform .no{color:var(--muted)}
+.doc .acts{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;margin-top:6px}
+.up{display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:0 14px;font-size:14px;font-weight:700;cursor:pointer;color:var(--gold);border:1px solid var(--gold);background:var(--gold-soft)}
+.up svg{width:15px;height:15px;stroke:currentColor;fill:none;stroke-width:2.2}
+.rmcard{background:none;border:0;cursor:pointer;color:var(--muted);font-size:13px;text-decoration:underline;text-underline-offset:3px;padding:4px 0}
+.status{font-size:14px;color:var(--gold);font-weight:600}
+.status.err{color:var(--warn);white-space:pre-line}
+.doc-input{display:none}
+.add{margin-top:16px}
+.addbtn{width:100%;min-height:52px;border:1px dashed var(--gold);background:none;color:var(--gold);font-weight:700;font-size:14px;letter-spacing:.08em;text-transform:uppercase;cursor:pointer}
+.addform{display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:12px;border:1px solid var(--gold);background:var(--gold-soft)}
+.addform label{flex:1 1 100%;font-size:13px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--gold)}
+.addform input{flex:1 1 200px;min-width:0;font:inherit;font-size:16px;padding:9px 10px;border:1px solid var(--line);background:var(--paper);color:var(--text)}
+.addform .yes{color:var(--gold)}
+
+/* Rodapé */
+footer{background:var(--ink);color:var(--on-ink-muted);margin-top:56px}
+footer .wrap{padding-block:40px;display:flex;flex-direction:column;gap:10px;font-size:14px}
+.foot-brand{font-family:var(--serif);font-size:30px;color:var(--on-ink)}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.chev::after{transition:none}}
+</style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@900&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap">
+<style id="cdv-skin">
+/* Clube do Viajante: só cores e fontes (navy #2a3246, fundo #eeeeee, coral #ff585e, azul #126eff) */
+:root{--ink:#2a3246;--ink2:#222a3c;--paper:#eeeeee;--card:#ffffff;--text:#1f2534;--muted:#5a6172;--line:rgba(42,50,70,.16);
+  --gold:#c8333a;--gold-soft:rgba(255,88,94,.10);--gold-hi:#ff6b70;--gold-pale:#ffb3b6;
+  --on-ink:#f5f6f9;--on-ink-muted:rgba(245,246,249,.76);--on-ink-line:rgba(245,246,249,.16);
+  --cdv-blue:#0f5fd6;--cdv-blue-line:#126eff;
+  --serif:'Barlow Condensed','Arial Narrow',Impact,sans-serif;
+  --sans:'Plus Jakarta Sans',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--paper:#1b2130;--card:#232a3b;--text:#eef0f4;--muted:#a9b0bf;--line:rgba(238,240,244,.14);--gold:#ff6b70;--gold-soft:rgba(255,88,94,.14);--cdv-blue:#5c9dff;--cdv-blue-line:#5c9dff}}
+:root[data-theme="dark"]{--paper:#1b2130;--card:#232a3b;--text:#eef0f4;--muted:#a9b0bf;--line:rgba(238,240,244,.14);--gold:#ff6b70;--gold-soft:rgba(255,88,94,.14);--cdv-blue:#5c9dff;--cdv-blue-line:#5c9dff}
+.brand .wrap,.cover h1,.blk-h h2,.overview .green .vl,.stay .n,.day-h .h2,.foot-brand{font-weight:900}
+em.g,.blk-h h2 em,.brand span,.foot-brand span{font-style:normal}
+.cover::after{background:radial-gradient(circle,rgba(255,88,94,.16),transparent 62%)}
+.facts span{border-color:rgba(255,107,112,.5);background:rgba(26,31,45,.35)}
+.bar{border-bottom-color:rgba(255,107,112,.3)}
+.chip:hover,.chip.on{border-color:rgba(255,107,112,.6)}
+.pill{border-color:rgba(255,107,112,.5)}
+.chev{border-color:rgba(255,107,112,.55)}
+.day-h:hover{background:#323c54}
+.day-h .pic .cap{background:linear-gradient(180deg,transparent,rgba(26,31,45,.85))}
+:focus-visible{outline-color:var(--cdv-blue-line)}
+.nb:hover{border-color:var(--cdv-blue-line);color:var(--cdv-blue)}
+.nb.waze{color:var(--cdv-blue);border-color:var(--cdv-blue-line)}
+.nav svg,.file svg{fill:var(--cdv-blue-line)}
+.file a:hover{color:var(--cdv-blue)}
+.copy{color:var(--cdv-blue)}
+.tip::before{content:"Dica do Clube"}
+</style>
+</head>
+<body>
+<header class="cover" id="topo">
+  <div class="brand"><div class="wrap" id="brand"></div></div>
+  <div class="wrap" id="cover"></div>
+</header>
+<nav class="bar" aria-label="Navegação do roteiro"><div class="wrap" id="bar"></div></nav>
+<main>
+  <section class="blk" id="visao-geral"><div class="wrap">
+    <div class="blk-h"><span class="eyebrow">Visão geral</span><h2>A <em>viagem</em></h2></div>
+    <div class="overview" id="overview-grid"></div>
+    <p class="note" id="obs-text" hidden></p>
+  </div></section>
+  <section class="blk" id="voos" hidden><div class="wrap">
+    <div class="blk-h"><span class="eyebrow">Voos</span><h2>Ida e <em>volta</em></h2></div>
+    <div class="flights" id="voos-container"></div>
+  </div></section>
+  <section class="blk" id="hospedagem" hidden><div class="wrap">
+    <div class="blk-h"><span class="eyebrow">Hospedagem</span><h2>Onde <em>ficar</em></h2></div>
+    <div class="stays" id="hospedagem-container"></div>
+  </div></section>
+  <section class="blk" id="servicos" hidden><div class="wrap">
+    <div class="blk-h"><span class="eyebrow">Reservas e serviços</span><h2>Reservas e <em>serviços</em></h2></div>
+    <div class="todo" id="servicos-grid"></div>
+  </div></section>
+  <div id="roteiro" hidden>
+    <div class="wrap days-intro"><div class="blk-h"><span class="eyebrow">Dia a dia</span><h2>O <em>roteiro</em></h2></div>
+      <button type="button" class="all" id="toggle-all">Abrir todos os dias</button></div>
+    <div id="timeline"></div>
+  </div>
+  <section class="blk" id="documentos" hidden><div class="wrap">
+    <div class="blk-h"><span class="eyebrow">Documentos</span><h2>Pasta de <em>viagem</em></h2></div>
+    <p class="docs-help">Anexe aqui comprovantes, passaportes e reservas. Os arquivos ficam salvos no roteiro e abrem em qualquer aparelho.</p>
+    <div class="docs" id="docs-grid"></div>
+    <div class="add" id="docs-add"></div>
+  </div></section>
+</main>
+<footer><div class="wrap"><span class="foot-brand" id="footer-brand"></span><span id="footer-note"></span></div></footer>
+
+<script>
+const ROTEIRO_DATA = {"titulo":"New York","subtitulo":"Família com criança — Natal e Ano Novo em Manhattan","eyebrow":"Clube do Viajante · Nova York, EUA","pills":["24–31 Dez 2025","3 viajantes","Família · Luxo","Réveillon em NY"],"visaoGeral":[{"label":"DESTINO","value":"Nova York, EUA","variant":""},{"label":"DATAS","value":"24 a 31 de dezembro de 2025","variant":""},{"label":"VIAJANTES","value":"Casal + 1 filho (7 anos)","variant":""},{"label":"HOSPEDAGEM","value":"Voco Times Square, Manhattan","variant":""},{"label":"ORÇAMENTO","value":"Luxo","variant":""},{"label":"ESTILO","value":"Familiar · Cultural · Festivo","variant":""}],"obs":"<b>Clima:</b> Entre -3°C e 7°C, com sensação térmica podendo chegar a -10°C com vento. Neve possível. Anoitece por volta das 16h30.<br><b>Roupas essenciais:</b> Casaco puffer para -10°C, luvas, gorro, cachecol e bota impermeável para todos — especialmente para o Mateus. Leve 2 pares de luvas para ele.<br><b>Reservas urgentes:</b> Ferry Estátua da Liberdade (statuecruises.com), Top of the Rock com time slot, American Museum of Natural History + Hayden Planetarium (amnh.org), Intrepid Museum (intrepidmuseum.org), ingressos Rangers (stubhub.com), car service chegada JFK e saída 31/12 (blacklane.com).<br><b>Atenção:</b> Verificar se Vessel está reaberto (vesselnyc.com) e confirmar Holiday Nostalgia Train em dezembro de 2025 (nytransitmuseum.org).","footerNote":"Nova York, EUA · Roteiro personalizado","voos":[{"tipo":"ida","data":"2025-12-24","dataChegada":"2025-12-24","cia":"LATAM","nvoo":"3267","classe":"","origemIata":"GYN","origemNome":"Goiânia","destinoIata":"GRU","destinoNome":"São Paulo","horaPartida":"13:50","horaChegada":"15:40","pnr":"","conexao":""},{"tipo":"ida","data":"2025-12-24","dataChegada":"2025-12-25","cia":"LATAM","nvoo":"8180","classe":"","origemIata":"GRU","origemNome":"São Paulo","destinoIata":"JFK","destinoNome":"Nova York","horaPartida":"22:50","horaChegada":"06:45","pnr":"","conexao":""},{"tipo":"volta","data":"2025-12-31","dataChegada":"2026-01-01","cia":"LATAM","nvoo":"8181","classe":"","origemIata":"JFK","origemNome":"Nova York","destinoIata":"GRU","destinoNome":"São Paulo","horaPartida":"19:10","horaChegada":"07:00","pnr":"","conexao":""},{"tipo":"volta","data":"2026-01-01","dataChegada":"2026-01-01","cia":"LATAM","nvoo":"3266","classe":"","origemIata":"GRU","origemNome":"São Paulo","destinoIata":"GYN","destinoNome":"Goiânia","horaPartida":"11:40","horaChegada":"13:15","pnr":"","conexao":""}],"hospedagem":[{"cidade":"Nova York","nome":"Voco Times Square","checkin":"2025-12-25","checkout":"2025-12-31","noites":6,"hospedes":"3","conf":""}],"servicos":[{"nome":"Ferry Estátua da Liberdade — Pedestal Access (27/12)","badge":"Prioridade","meta":"27 dez · statuecruises.com"},{"nome":"Top of the Rock — time slot (25/12)","badge":"Prioridade","meta":"25 dez · topoftherocknyc.com"},{"nome":"American Museum of Natural History + Hayden Planetarium (26/12)","badge":"Prioridade","meta":"26 dez · amnh.org"},{"nome":"Intrepid Museum (29/12)","badge":"Reservar","meta":"29 dez · intrepidmuseum.org"},{"nome":"NY Rangers vs Detroit Red Wings — Madison Square Garden (29/12)","badge":"Prioridade","meta":"29 dez · stubhub.com ou seatgeek.com"},{"nome":"Car service privativo JFK → Hotel (25/12)","badge":"Prioridade","meta":"25 dez · blacklane.com ou dial7.com"},{"nome":"Car service Hotel → JFK (31/12)","badge":"Prioridade","meta":"31 dez · blacklane.com ou dial7.com"},{"nome":"Fogo de Chão (25/12)","badge":"Reservar","meta":"25 dez · OpenTable — já reservado"},{"nome":"Carmine's (26/12)","badge":"Reservar","meta":"26 dez · OpenTable — já reservado"},{"nome":"Tony's Di Napoli (30/12)","badge":"Reservar","meta":"30 dez · OpenTable — já reservado"},{"nome":"Almoço de despedida — The View ou Le Bernardin (31/12)","badge":"Prioridade","meta":"31 dez · reservar com antecedência"},{"nome":"Edge NYC (30/12)","badge":"Reservar","meta":"30 dez · edgenyc.com"},{"nome":"Summit One Vanderbilt (opcional)","badge":"Opcional","meta":"summitov.com"}],"documentos":[{"docId":"embarque-gyn-gru","icon":"🛫","titulo":"Cartão de Embarque · GYN → GRU","meta":"24 dez · Voo LATAM 3267 · 13:50","badge":"Pendente","badgeClass":"pending"},{"docId":"embarque-gru-jfk","icon":"🛫","titulo":"Cartão de Embarque · GRU → JFK","meta":"24 dez · Voo LATAM 8180 · 22:50","badge":"Pendente","badgeClass":"pending"},{"docId":"embarque-jfk-gru","icon":"🛫","titulo":"Cartão de Embarque · JFK → GRU","meta":"31 dez · Voo LATAM 8181 · 19:10","badge":"Pendente","badgeClass":"pending"},{"docId":"embarque-gru-gyn","icon":"🛫","titulo":"Cartão de Embarque · GRU → GYN","meta":"01 jan · Voo LATAM 3266 · 11:40","badge":"Pendente","badgeClass":"pending"},{"docId":"passaporte","icon":"🛂","titulo":"Passaportes (3 viajantes)","meta":"Verificar validade mínima de 6 meses","badge":"Pendente","badgeClass":"pending"},{"docId":"voucher-hotel","icon":"🏨","titulo":"Voucher do Hotel · Voco Times Square","meta":"Check-in 25 dez · Check-out 31 dez","badge":"Pendente","badgeClass":"pending"},{"docId":"seguro-viagem","icon":"🛡️","titulo":"Seguro Viagem","meta":"Cobertura internacional para 3 pessoas","badge":"Pendente","badgeClass":"pending"},{"docId":"ingresso-estatua","icon":"🗽","titulo":"Ingresso Ferry · Estátua da Liberdade","meta":"27 dez · Pedestal Access · statuecruises.com","badge":"Pendente","badgeClass":"pending"},{"docId":"ingresso-rangers","icon":"🏒","titulo":"Ingressos NY Rangers vs Red Wings","meta":"29 dez · Madison Square Garden","badge":"Pendente","badgeClass":"pending"}],"dias":[{"num":1,"data":"2025-12-24","titulo":"Viagem — GYN › GRU › JFK","energia":"Leve","resumo":"Dia de viagem com dois voos: Goiânia–São Paulo à tarde e São Paulo–Nova York à noite. A conexão em Guarulhos tem cerca de 7 horas de folga — confortável para a família. Considere usar a sala VIP em GRU antes do voo noturno longo. Separe na bagagem de mão casacos pesados e uma muda de roupa, pois o check-in no hotel só abre às 16h. Saída do hotel: N/A — dia de viagem.","imagem":{"url":"https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Terminal_3_de_Guarulhos.jpg/1280px-Terminal_3_de_Guarulhos.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail","legenda":"Aeroporto Internacional de Guarulhos, ponto de conexão para Nova York","credito":"Wikimedia Commons"},"atividades":[{"horario":"13:50–15:40","nome":"Voo GYN → GRU (LATAM 3267)","descricao":"Voo doméstico de Goiânia para São Paulo–Guarulhos. Duração aproximada de 1h50. Chegada ao Terminal 2 de Guarulhos.","dica":"Embarque com antecedência — chegue ao aeroporto de Goiânia com 1h30 de antecedência."},{"horario":"15:40–22:50","nome":"Conexão em Guarulhos","descricao":"Cerca de 7 horas de conexão em GRU. Tempo confortável para jantar, descansar e aproveitar a sala VIP. Para viagem luxo, considere acesso à Sala VIP LATAM ou Centurion Lounge (Amex). Acesso avulso: ~R$ 350–500 por pessoa.","dica":"Jantar especial de Natal no restaurante Cantu (Terminal 3) pode ser uma boa opção para celebrar antes de decolar."},{"horario":"22:50–06:45","nome":"Voo GRU → JFK (LATAM 8180)","descricao":"Voo noturno internacional de São Paulo para Nova York–JFK. Duração aproximada de 10h. Chegada em 25/12 às 06:45 no horário local.","dica":"Leve travesseiro de pescoço e fone com cancelamento de ruído para o Mateus. Peça o berço ou assento extra se disponível na classe escolhida."}],"deslocamentos":["Goiânia → Aeroporto Santa Genoveva: táxi ou Uber, ~20 min","GRU → JFK: voo LATAM 8180, ~10h"],"custos":[{"label":"Sala VIP GRU (opcional, por pessoa)","valor":"R$ 350–500"},{"label":"Jantar conexão GRU (por pessoa)","valor":"R$ 80–150"}],"custoTotal":"R$ 430–650 por pessoa (opcionais)"},{"num":2,"data":"2025-12-25","titulo":"Chegada e Natal em Manhattan","energia":"Moderado","resumo":"Chegada ao JFK às 06:45 de Natal. Após transfer privativo, café da manhã tranquilo e tentativa de early check-in no Voco Times Square. Com o hotel resolvido, o roteiro passa pelo Grand Central, Bryant Park Winter Village para almoço natalino, Top of the Rock ao início da tarde e uma noite mágica com Rockefeller Center, Saint Patrick, vitrines de Natal da 5ª Avenida, show de luzes do Saks e jantar no Fogo de Chão. Saída do hotel: 11:00.","imagem":{"url":"https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Rockefeller_Center_logo.svg/1280px-Rockefeller_Center_logo.svg.png?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail","legenda":"Rockefeller Center e a icônica árvore de Natal de Nova York","credito":"Wikimedia Commons"},"atividades":[{"horario":"06:45–08:30","nome":"Chegada JFK e transfer privativo","descricao":"Desembarque no JFK após voo noturno. Transfer privativo pré-agendado (Blacklane ou Dial 7) com motorista esperando no desembarque. Tempo estimado até o hotel: 45–60 min.","dica":"Reserve o car service com antecedência em blacklane.com. Para família com bagagem e criança cansada às 7h, vale cada centavo. Custo: ~US$ 110–150."},{"horario":"08:30–09:30","nome":"Café da manhã e descanso no hotel","descricao":"Café da manhã leve perto do hotel ou room service. Tente o early check-in — para viagem luxo, considere pagar uma meia diária para garantir o quarto desde cedo.","dica":"Ligue com antecedência para o Voco solicitando early check-in formal. Se não conseguir, deixe as malas na recepção e saia para explorar."},{"horario":"11:00–11:45","nome":"Grand Central Terminal","descricao":"Uma das estações mais bonitas do mundo. Visite o saguão principal e procure o ponto de sussurro nos cantos da galeria — ótima curiosidade para o Mateus: você fala baixinho num canto e a pessoa no canto oposto ouve claramente.","dica":"Gratuito. Evite o horário de rush (8h–9h30 e 17h–18h30). Leva cerca de 30–40 minutos."},{"horario":"11:45–13:30","nome":"Bryant Park Winter Village","descricao":"Vilarejo de Natal ao ar livre no coração de Midtown, com barraquinhas, pista de patinação e clima natalino encantador. Almoço no próprio parque entre as barracas de comida.","dica":"Verifique se estará aberto no dia 25/12 em bryantpark.org — em anos anteriores fechou cedo no Natal. Pista de patinação é gratuita (aluguel de patins ~US$ 20)."},{"horario":"13:30–14:00","nome":"New York Public Library","descricao":"Fachada icônica com os leões de mármore Patience e Fortitude na entrada. Parada rápida para foto — o Mateus vai gostar dos leões gigantes.","dica":"Gratuito, só a fachada externa. Leva 15 minutos."},{"horario":"14:00–16:00","nome":"Top of the Rock","descricao":"Mirante do Rockefeller Center com uma das vistas mais fotogênicas de Manhattan — Empire State Building ao fundo é o cartão-postal perfeito. Mais intuitivo para criança que o Summit.","dica":"Reserve time slot com antecedência em topoftherocknyc.com — o dia 25/12 é muito movimentado. Chegue 15 min antes do horário. Custo: ~US$ 62 adulto / ~US$ 52 criança (6–12)."},{"horario":"16:00–17:30","nome":"Descanso no hotel","descricao":"Descanso obrigatório após chegada de voo noturno e manhã intensa. Vocês terão dormido mal no avião — um cochilo de 1h faz toda a diferença para aproveitar a noite natalina.","dica":"Coloque o Mateus para descansar também. A noite ainda é longa e linda!"},{"horario":"17:30–18:30","nome":"Rockefeller Center + Saint Patrick + Vitrines de Natal","descricao":"Árvore de Natal do Rockefeller Center iluminada, Catedral de Saint Patrick e caminhada pelas vitrines temáticas das lojas da 5ª Avenida. Uma das experiências mais mágicas de NY no Natal.","dica":"Gratuito. O movimento é intenso mas o clima é único. Mantenha o Mateus de mão dada na multidão."},{"horario":"18:30–19:00","nome":"Saks Fifth Avenue — Show de Luzes","descricao":"Show de luzes projetado na fachada do Saks Fifth Avenue, sincronizado com música. Um dos espetáculos de Natal mais famosos de Nova York — gratuito e de tirar o fôlego.","dica":"O show acontece em horários programados (geralmente de hora em hora a partir das 17h). Verifique os horários exatos em saksfifthavenue.com. Chegue 15 min antes para bom posicionamento."},{"horario":"19:00–21:00","nome":"Jantar — Fogo de Chão","descricao":"Churrascaria brasileira premiada em Nova York, perfeita para celebrar o Natal da família. Rodízio de carnes nobres com salada bar completo.","dica":"Reserva já confirmada no OpenTable. Confirme que é para 25/12. Pode haver menu especial de Natal — verifique com o restaurante com antecedência."},{"horario":"21:00–21:30","nome":"Passeio pela Times Square iluminada","descricao":"Caminhada de volta ao hotel passando pela Times Square iluminada na noite de Natal. Uma das experiências mais vibrantes e únicas do mundo.","dica":"Gratuito. Fique atento aos pertences na multidão. O Mateus vai adorar as luzes e a energia do lugar."}],"deslocamentos":["JFK → Voco Times Square: car service privativo, ~45–60 min, ~US$ 110–150","Hotel → Grand Central: a pé, ~10 min","Grand Central → Bryant Park: a pé, ~5 min","Bryant Park → NY Public Library: a pé, ~3 min","Library → Top of the Rock: a pé, ~5 min","Top of the Rock → Hotel: a pé, ~10 min","Hotel → Rockefeller Center: a pé, ~8 min","Rockefeller → Fogo de Chão: a pé, ~10 min","Fogo de Chão → Hotel via Times Square: a pé, ~15 min"],"custos":[{"label":"Car service JFK → Hotel","valor":"US$ 110–150"},{"label":"Top of the Rock (2 adultos + 1 criança)","valor":"~US$ 176"},{"label":"Almoço Bryant Park (por pessoa)","valor":"~US$ 20–30"},{"label":"Jantar Fogo de Chão (por pessoa)","valor":"~US$ 70–90"}],"custoTotal":"~US$ 400–470 por pessoa"},{"num":3,"data":"2025-12-26","titulo":"Central Park + Museu de História Natural + Herald Square","energia":"Moderado","resumo":"Manhã no Central Park com playground e o encantador Belvedere Castle, seguido de uma tarde no American Museum of Natural History — com dinossauros e o Hayden Planetarium para o Mateus enlouquecer. Fim de tarde com compras pós-Natal em Herald Square (Macy's reabre hoje!) e jantar em família no Carmine's com suas porções generosas de italiano. Saída do hotel: 09:30.","imagem":{"url":"https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/AMNH-exterior.jpg/1280px-AMNH-exterior.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail","legenda":"American Museum of Natural History, no Upper West Side de Manhattan","credito":"Wikimedia Commons"},"atividades":[{"horario":"09:30–10:00","nome":"Saída para o Central Park — entrada oeste (72nd St)","descricao":"Metrô linha B/C até 72nd St ou Uber (~US$ 15). Entrada no parque pelo lado oeste, o mais próximo do museu.","dica":"Temperatura pode estar próxima de 0°C. Casaco, luvas e gorro são obrigatórios. O parque nevado é mágico!"},{"horario":"10:00–10:30","nome":"Diana Ross Playground","descricao":"Um dos playgrounds mais queridos do Central Park, a 2 minutos a pé da entrada oeste. Ótimo para o Mateus gastar energia antes do museu.","dica":"Gratuito. Fica na 81st St & Central Park West, bem em frente ao museu."},{"horario":"10:30–11:00","nome":"Belvedere Castle","descricao":"Castelinho de verdade dentro do Central Park, com vista linda para o Turtle Pond. Gratuito e aberto ao público — o Mateus vai sentir que é um castelo de verdade! Fica na 79th St, ~20 min a pé da entrada oeste.","dica":"Abre às 10h no inverno. Gratuito. Vista do Turtle Pond é linda no inverno. Leva ~30 minutos."},{"horario":"11:45–12:00","nome":"Deslocamento até o Museu","descricao":"Caminhada de ~10 minutos do Belvedere Castle até a entrada do American Museum of Natural History na Central Park West.","dica":""},{"horario":"12:00–12:30","nome":"Hayden Planetarium — Space Show","descricao":"Sessão imersiva no planetário esférico — uma das melhores experiências científicas para criança em Nova York. Reserve o horário com antecedência pois as sessões lotam rapidamente.","dica":"Reserve separadamente em amnh.org. Custo adicional: ~US$ 18 adulto / ~US$ 13 criança. Chegue 10 min antes da sessão."},{"horario":"12:30–14:00","nome":"American Museum of Natural History","descricao":"Um dos maiores museus de história natural do mundo. Destaques para o Mateus: salão dos dinossauros (imperdível!), baleia azul suspensa no teto, dioramas de animais africanos.","dica":"Reserve ingressos em amnh.org para evitar fila — o dia 26/12 (sábado pós-Natal) é um dos mais movimentados do ano. Ingresso: ~US$ 28 adulto / ~US$ 16 criança."},{"horario":"14:00–15:00","nome":"Almoço no Café on 1 (dentro do museu)","descricao":"Restaurante interno do museu — prático e evita deslocamento desnecessário no meio do dia.","dica":"Chega a ficar lotado. Se a fila estiver grande, o food court no piso inferior é uma alternativa mais rápida."},{"horario":"15:00–17:00","nome":"Continuar no museu","descricao":"Continue explorando — salão de meteoritos, exposição do oceano, salão dos mamíferos. O museu é enorme e facilmente ocupa o dia todo.","dica":"Foque nos andares com dinossauros e animais — são os mais impactantes para criança de 7 anos."},{"horario":"17:00–19:00","nome":"Herald Square — compras pós-Natal","descricao":"Macy's reabre normalmente no dia 26/12 com liquidação pós-Natal. Old Navy, Nordstrom Rack e Zara também têm boas ofertas. Para viagem luxo, considere também a Bloomingdale's na 59th St — mais sofisticada e menos caótica.","dica":"Metrô linha B/C de 81st St até 34th St–Herald Square (~10 min) ou Uber (~US$ 12–15). O movimento será intenso mas as ofertas compensam."},{"horario":"19:30–21:30","nome":"Jantar — Carmine's","descricao":"Restaurante italiano clássico de Nova York, famoso pelas porções gigantes para compartilhar. Ambiente animado e ótimo para família.","dica":"Reserva confirmada no OpenTable para 26/12. Uma entrada + um prato principal costuma servir 3–4 pessoas. Localizado na 44th St, perto do hotel."}],"deslocamentos":["Hotel → Central Park (72nd St oeste): metrô B/C ou Uber, ~15 min, ~US$ 15","Central Park → AMNH: a pé, ~10 min","AMNH → Herald Square: metrô B/C de 81st St até 34th St, ~10 min, ou Uber ~US$ 12–15","Herald Square → Carmine's: metrô ou Uber, ~10 min"],"custos":[{"label":"AMNH ingresso (2 adultos + 1 criança)","valor":"~US$ 72"},{"label":"Hayden Planetarium (2 adultos + 1 criança)","valor":"~US$ 49"},{"label":"Almoço no museu (por pessoa)","valor":"~US$ 20–25"},{"label":"Jantar Carmine's (por pessoa)","valor":"~US$ 45–60"}],"custoTotal":"~US$ 220–280 por pessoa"},{"num":4,"data":"2025-12-27","titulo":"Downtown — Estátua da Liberdade, 9/11 e Lower East Side","energia":"Intenso","resumo":"Dia épico no downtown de Manhattan. Ferry para a Estátua da Liberdade com Pedestal Access logo cedo, seguido do SeaGlass Carousel, Charging Bull, Wall Street e o tocante 9/11 Memorial. Almoço no Hudson Eats com vista para o Hudson River. À tarde, o Holiday Nostalgia Train com vagões vintage dos anos 1930–60 rodando de verdade — uma das experiências mais únicas de NY para família. Noite com o icônico pastrami do Katz's e a loja de doces mais antiga de NY. Saída do hotel: 09:00.","imagem":{"url":"https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Front_view_of_Statue_of_Liberty_%28cropped%29.jpg/1280px-Front_view_of_Statue_of_Liberty_%28cropped%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail","legenda":"Estátua da Liberdade, símbolo de Nova York e dos Estados Unidos","credito":"Wikimedia Commons"},"atividades":[{"horario":"09:00–09:30","nome":"Deslocamento para Battery Park","descricao":"Metrô linha 4/5 até Bowling Green ou 1 até South Ferry. Chegue com 45 minutos de antecedência ao ferry — a segurança é rigorosa, similar a um aeroporto.","dica":"Uber também é opção (~US$ 25–35 do hotel). No metrô leva ~25–30 min."},{"horario":"09:30–10:15","nome":"Aguardar embarque no Battery Park","descricao":"Fila e segurança para o ferry. Battery Park é bonito com vista para a Estátua — ótimo para fotos enquanto aguardam.","dica":"Reserve os ingressos com MUITA antecedência em statuecruises.com — o ferry no pós-Natal esgota semanas antes. Escolha Pedestal Access para melhor experiência."},{"horario":"10:15–13:30","nome":"Ferry — Estátua da Liberdade + Ellis Island","descricao":"Ferry para a Liberty Island com acesso ao pedestal da Estátua da Liberdade — vista incrível de lá de cima. Se tiver tempo, Ellis Island conta a história da imigração americana de forma muito impactante.","dica":"Pedestal Access: ~US$ 24 adulto / ~US$ 14 criança + taxas. Crown Access esgota com meses de antecedência. Ellis Island facilmente ocupa 1–2h extras — avalie se vale o tempo."},{"horario":"13:30–14:00","nome":"SeaGlass Carousel","descricao":"Carrossel subaquático dentro de uma concha gigante em Battery Park — uma das atrações mais criativas de NY. O Mateus vai adorar os peixes luminosos que giram suavemente.","dica":"Funciona qui–dom, ~US$ 5 por pessoa. Confirme horário de inverno em seaglasscarousel.nyc."},{"horario":"14:00–14:30","nome":"Charging Bull + Wall Street","descricao":"O touro de bronze mais famoso do mundo em Bowling Green e a icônica Wall Street com a Bolsa de Valores de NY. Passeio rápido e muito fotogênico.","dica":"Gratuito. O touro sempre tem fila para foto — tenha paciência ou chegue cedo. 10 min a pé do SeaGlass."},{"horario":"14:30–15:15","nome":"9/11 Memorial","descricao":"As duas piscinas com os nomes das vítimas do atentado de 11 de setembro — um memorial respeitoso, bonito e muito tocante. Gratuito ao ar livre.","dica":"O Memorial externo é gratuito e adequado para criança de 7 anos. O Museu (~US$ 33/adulto) é mais pesado emocionalmente — para esta idade, o Memorial já é suficiente. Explique ao Mateus de forma simples o que aconteceu."},{"horario":"15:15–15:45","nome":"Almoço — Hudson Eats no Brookfield Place","descricao":"Food hall moderno no Brookfield Place com várias opções gastronômicas e vista para o Hudson River. Boa variedade para a família.","dica":"Fica a ~10 min a pé do 9/11 Memorial. Preços: ~US$ 15–25 por pessoa."},{"horario":"15:50–17:00","nome":"Holiday Nostalgia Train","descricao":"O Transit Museum coloca para rodar vagões vintage dos anos 1930–60 em trilhos de verdade aos domingos de dezembro. A estação 2 Av–Houston St (linha F sentido uptown) fica a uma quadra do Katz's. Custo: passagem normal do metrô (~US$ 2,90).","dica":"CONFIRME a programação de 2025 em nytransitmuseum.org antes de incluir no roteiro definitivo. Em anos anteriores rodou das 10h às 17h — o horário pode mudar."},{"horario":"17:00–17:30","nome":"Economy Candy","descricao":"A loja de doces mais antiga de Nova York, no Lower East Side. Paredes cobertas de balas, chocolates e doces importados de todos os tipos. O Mateus vai enlouquecer!","dica":"Gratuito para entrar. Orçamento uma verba para doces 😄 Fica a 5 min a pé do Katz's."},{"horario":"17:30–19:30","nome":"Jantar — Katz's Delicatessen","descricao":"O pastrami mais famoso do mundo, numa delicatessen que existe desde 1888. Experiência gastronômica icônica e histórica de Nova York.","dica":"Não aceita reserva — fila possível de 30–45 min no domingo à noite. Para viagem luxo com criança, avalie se vale a espera. Alternativa: 2nd Ave Deli (mesmo estilo, aceita reserva)."}],"deslocamentos":["Hotel → Battery Park: metrô linha 1 até South Ferry, ~25–30 min, ~US$ 2,90 por pessoa","Battery Park → SeaGlass Carousel: a pé, ~2 min","SeaGlass → Charging Bull: a pé, ~5 min","Charging Bull → 9/11 Memorial: a pé, ~8 min","9/11 Memorial → Brookfield Place: a pé, ~10 min","Brookfield Place → Estação 2 Av–Houston St: Uber ou metrô, ~15–20 min","Estação Houston St → Economy Candy → Katz's: a pé, ~5 min","Katz's → Hotel: Uber, ~20–25 min, ~US$ 20–25"],"custos":[{"label":"Ferry Estátua da Liberdade — Pedestal Access (2 adultos + 1 criança)","valor":"~US$ 62"},{"label":"SeaGlass Carousel (3 pessoas)","valor":"~US$ 15"},{"label":"Almoço Hudson Eats (por pessoa)","valor":"~US$ 15–25"},{"label":"Holiday Nostalgia Train (por pessoa)","valor":"~US$ 2,90"},{"label":"Jantar Katz's (por pessoa)","valor":"~US$ 25–35"}],"custoTotal":"~US$ 150–200 por pessoa"},{"num":5,"data":"2025-12-28","titulo":"Brooklyn — Ponte, DUMBO e Pôr do Sol","energia":"Moderado","resumo":"Dia inteiramente dedicado ao Brooklyn. Caminhada pela Brooklyn Bridge com vista para Manhattan, chegada ao DUMBO pela Washington Street fotogênica, parque à beira do rio com Jane's Carousel e sorvete clássico. Tarde com playground do Pier 6 para o Mateus, pôr do sol deslumbrante no Pier 1 com o skyline de Manhattan acendendo e vista da Brooklyn Heights Promenade. Volta de ferry e jantar no Junior's de Manhattan. Saída do hotel: 09:00.","imagem":{"url":"https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Brooklyn_Bridge_Manhattan.jpg/1280px-Brooklyn_Bridge_Manhattan.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail","legenda":"Brooklyn Bridge e o skyline de Manhattan ao fundo","credito":"Wikimedia Commons"},"atividades":[{"horario":"09:00–09:30","nome":"Deslocamento para a Brooklyn Bridge","descricao":"Metrô linha A/C até High St–Brooklyn Bridge ou linha 4/5/6 até Brooklyn Bridge–City Hall. Início da caminhada pela ponte pelo lado Manhattan.","dica":"City Hall pode ser visitado rapidamente para foto antes de entrar na ponte, mas não é parada obrigatória."},{"horario":"09:30–10:20","nome":"Caminhada pela Brooklyn Bridge","descricao":"Uma das experiências mais icônicas de Nova York — 1,8 km sobre o East River com vista privilegiada para Manhattan e Brooklyn. No sentido Manhattan→Brooklyn, a vista de chegada ao DUMBO é a mais fotogênica.","dica":"Leve luvas extras para o Mateus — as mãos congelam na grade metálica no inverno. Cuidado com ciclistas na faixa ao lado. Duração: ~40–50 min."},{"horario":"10:20–11:00","nome":"Washington Street — foto icônica do DUMBO","descricao":"A rua de paralelepípedos com a Manhattan Bridge enquadrada perfeitamente ao fundo — um dos pontos mais fotografados de Nova York. No fim da tarde a luz é perfeita, mas de manhã também funciona bem.","dica":"Gratuito. Chegue cedo para evitar multidão na foto perfeita."},{"horario":"11:00–11:30","nome":"Brooklyn Bridge Park — explorar","descricao":"Parque linear à beira do rio com gramados, vista frontal para o skyline de Manhattan e a Brooklyn Bridge inteira no fundo. Ótimo para fotos em família.","dica":"Gratuito. Área bem preservada e segura."},{"horario":"11:30–12:00","nome":"Jane's Carousel","descricao":"Carrossel antigo restaurado dos anos 1920, dentro de uma caixa de vidro transparente no Brooklyn Bridge Park. Uma das atrações mais fotogênicas e encantadoras de Nova York.","dica":"Funciona qui–seg, ~US$ 2 por pessoa. Confirme horário de inverno em janescarousel.com. Fechado terças e quartas."},{"horario":"12:00–13:30","nome":"Almoço — Time Out Market","descricao":"Mercado gastronômico com várias opções em espaço amplo e terraço com vista. Melhor escolha para família pois cada um pode escolher o que quiser — o Mateus não precisa comer lagosta 😄","dica":"~US$ 20–35 por pessoa. Fica em 55 Water St, DUMBO. Luke's Lobster (60 Water St) é alternativa mais rápida para os adultos quererem lagosta."},{"horario":"13:30–14:00","nome":"Brooklyn Ice Cream Factory","descricao":"Sorveteria clássica no Fulton Ferry Landing, praticamente uma tradição do Brooklyn. Sorvete artesanal em sabores clássicos.","dica":"Confirme funcionamento no inverno antes de incluir. Mas sorvete no frio de NY é uma experiência 😄"},{"horario":"14:00–15:30","nome":"Pier 6 Playground","descricao":"O maior playground do Brooklyn Bridge Park, com balanços, escorregadores e estruturas de aventura. Perfeito para o Mateus gastar a energia acumulada do dia.","dica":"Gratuito. Uma das melhores áreas de lazer infantil de Nova York."},{"horario":"15:30–16:00","nome":"Squibb Park Bridge → Brooklyn Heights Promenade","descricao":"Suba pela ponte de madeira Squibb Park Bridge (o Mateus vai adorar a textura diferente!) e chegue à Brooklyn Heights Promenade — calçadão elevado com vista frontal para Manhattan inteira, numa rua de casas antigas de tijolinho.","dica":"~15 min a pé subindo do Pier 1. Gratuito. Uma das vistas mais bonitas de Nova York."},{"horario":"16:00–17:00","nome":"Pôr do Sol no Pier 1","descricao":"O skyline de Manhattan vai acendendo gradualmente enquanto o sol se põe por volta das 16h35. Uma das cenas mais bonitas de Nova York — completamente gratuita.","dica":"Cheguem ao Pier 1 uns 20 min antes do pôr do sol para escolher bom posicionamento. Frio intenso — agasalhem bem."},{"horario":"17:00–17:45","nome":"Ferry NYC de volta para Manhattan","descricao":"NYC Ferry linha East River saindo do DUMBO Landing (Old Fulton St) para o Pier 11/Wall St ou Midtown. Uma experiência em si mesma — vista de Manhattan pelo rio.","dica":"~US$ 4 por pessoa. Confirme horários em ferry.nyc — no inverno a frequência pode ser menor. Alternativa: Uber (~US$ 20–25)."},{"horario":"17:45–19:30","nome":"Descanso no hotel","descricao":"Descanso merecido após dia intenso de caminhadas.","dica":""},{"horario":"19:30–21:30","nome":"Jantar — Junior's (unidade Manhattan)","descricao":"O cheesecake mais famoso de Nova York num clássico diner americano. Para conveniência com criança cansada, use a unidade de Manhattan na 45th St & Broadway — a 5 minutos do hotel.","dica":"Sem reserva necessária geralmente, mas o cheesecake de red velvet é obrigatório!"}],"deslocamentos":["Hotel → Brooklyn Bridge (lado Manhattan): metrô A/C até High St, ~15 min, ~US$ 2,90","Brooklyn Bridge Park → Time Out Market: a pé, ~5 min","Time Out Market → Pier 6: a pé, ~10 min","Pier 6 → Squibb Park Bridge: a pé, ~10 min","Brooklyn Heights Promenade → Pier 1: a pé, ~15 min","DUMBO Landing → Manhattan (Pier 11): NYC Ferry, ~10 min, ~US$ 4","Pier 11 → Hotel: metrô ou Uber, ~20–25 min"],"custos":[{"label":"Jane's Carousel (3 pessoas)","valor":"~US$ 6"},{"label":"Almoço Time Out Market (por pessoa)","valor":"~US$ 20–35"},{"label":"NYC Ferry de volta (por pessoa)","valor":"~US$ 4"},{"label":"Jantar Junior's (por pessoa)","valor":"~US$ 30–45"}],"custoTotal":"~US$ 100–140 por pessoa"},{"num":6,"data":"2025-12-29","titulo":"Intrepid Museum + NY Rangers no MSG","energia":"Moderado","resumo":"Dia perfeito para o Mateus: manhã no Intrepid Museum com porta-aviões real, Space Shuttle Enterprise e submarino nuclear, almoço com o icônico Halal Guys e tarde de descanso antes do grande evento — jogo de hockey do NY Rangers contra o Detroit Red Wings no Madison Square Garden. Uma combinação inesquecível de aventura e esporte para a família. Saída do hotel: 09:30.","imagem":{"url":"https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/USS_Gerald_R._Ford_%28CVN-78%29_underway_on_8_April_2017.JPG/1280px-USS_Gerald_R._Ford_%28CVN-78%29_underway_on_8_April_2017.JPG?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail","legenda":"USS Intrepid, porta-aviões museu no Pier 86 de Manhattan","credito":"Wikimedia Commons"},"atividades":[{"horario":"09:30–10:00","nome":"Deslocamento para o Intrepid Museum","descricao":"O museu fica no Pier 86 (46th St & 12th Ave) — a ~15 minutos a pé do Voco Times Square ou Uber rápido (~US$ 10).","dica":""},{"horario":"10:00–13:30","nome":"Intrepid Sea, Air & Space Museum","descricao":"Um dos melhores museus de NY para crianças: porta-aviões USS Intrepid de verdade, Space Shuttle Enterprise (impressionante!), submarino USS Growler, simulador de voo e ponte de comando. Facilmente ocupa 3–4 horas.","dica":"Reserve online em intrepidmuseum.org para evitar fila. Vá direto ao Space Shuttle assim que entrar — a fila para o simulador de voo cresce rápido. Custo: ~US$ 36 adulto / ~US$ 26 criança (6–12)."},{"horario":"13:30–14:30","nome":"Almoço — The Halal Guys","descricao":"Uma das experiências gastronômicas mais autênticas de Nova York — o food cart que virou ícone da cidade, com arroz, frango ou carne e o famoso molho branco.","dica":"O cart original fica na 53rd St & 6th Ave (na rua, no frio). Para maior conforto com família, prefira a loja física mais próxima. ~US$ 12–15 por pessoa."},{"horario":"14:30–16:30","nome":"Descanso no hotel","descricao":"Descanso obrigatório antes do jogo noturno. Com criança de 7 anos, esse tempo de repouso é essencial para todos aproveitarem o jogo até o final.","dica":""},{"horario":"16:30–17:30","nome":"Nintendo World — Rockefeller Center","descricao":"Loja temática da Nintendo com experiências interativas, itens exclusivos e atmosfera de game ao vivo. Paraíso para o Mateus!","dica":"Gratuito para entrar. Reserve um orçamento para lembranças — é difícil sair de mãos vazias 🎮"},{"horario":"18:00–18:30","nome":"Jantar rápido perto do MSG","descricao":"Jante antes do jogo — a comida dentro do Madison Square Garden é cara e mediana. Dallas BBQ (8th Ave) é enorme, animado e bom para família com preço justo.","dica":"Chegue cedo para garantir mesa sem espera."},{"horario":"18:30–19:00","nome":"Chegada no Madison Square Garden","descricao":"MSG fica na 33rd St & 7th Ave — ~10 min a pé do hotel. Chegue com 1 hora de antecedência para segurança, encontrar os assentos e pegar lanche.","dica":"Para viagem luxo, considere assentos no nível do gelo (100s) para experiência completa. Compre o jersey do Rangers para o Mateus antes do jogo — ele vai se sentir parte do time!"},{"horario":"19:00–21:30","nome":"NY Rangers vs Detroit Red Wings — NHL","descricao":"Jogo de hockey no lendário Madison Square Garden — 3 períodos de 20 minutos com uma das atmosferas mais vibrantes do esporte americano. MUITO barulhento e rápido — o Mateus provavelmente vai adorar!","dica":"Explique as regras básicas antes: 3 períodos de 20 min, o objetivo é fazer o puck entrar no gol. Jogo termina ~21h30. Com criança de 7 anos é tarde, mas é uma vez na vida!"}],"deslocamentos":["Hotel → Intrepid Museum (Pier 86): a pé ~15 min ou Uber ~US$ 10","Intrepid → The Halal Guys (53rd & 6th): a pé ou Uber, ~15 min","Hotel → Nintendo World (Rockefeller Center): a pé, ~10 min","Nintendo World → Dallas BBQ → MSG: a pé, ~10–15 min","MSG → Hotel: a pé, ~10 min"],"custos":[{"label":"Intrepid Museum (2 adultos + 1 criança)","valor":"~US$ 98"},{"label":"Almoço Halal Guys (por pessoa)","valor":"~US$ 12–15"},{"label":"Ingressos Rangers — nível do gelo (por pessoa)","valor":"~US$ 150–300"},{"label":"Jantar Dallas BBQ (por pessoa)","valor":"~US$ 25–35"}],"custoTotal":"~US$ 350–450 por pessoa"},{"num":7,"data":"2025-12-30","titulo":"High Line + Chelsea + Hudson Yards","energia":"Moderado","resumo":"Véspera do Réveillon com um dos passeios mais charmosos de Nova York: o High Line, parque elevado sobre linha férrea desativada, seguido do Chelsea Market para almoço gourmet. Hudson Yards com arquitetura futurista e o mirante Edge (ou Vessel, se reaberto) à tarde. Jantar no Tony's Di Napoli e cedo para o hotel — amanhã é o grande dia! Saída do hotel: 10:00.","imagem":{"url":"https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/High_Line_20th_Street_looking_downtown.jpg/1280px-High_Line_20th_Street_looking_downtown.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail","legenda":"High Line, o parque elevado sobre a linha férrea desativada no West Side de Manhattan","credito":"Wikimedia Commons"},"atividades":[{"horario":"10:00–10:15","nome":"Deslocamento para o High Line","descricao":"Metrô linha A/C/E até 14th St ou linha 1 até 18th St. Ou a pé do hotel (~25 min caminhando pela 10th Ave).","dica":""},{"horario":"10:15–11:15","nome":"High Line Park","descricao":"Parque linear elevado construído sobre uma linha férrea desativada — uma das experiências mais únicas de NY. Entre pelo sul (Gansevoort St) e caminhe até a 34th St (~2,4 km). Vista para o Hudson River e os prédios do West Side.","dica":"Gratuito. No inverno a vegetação está seca mas a vista urbana é linda. Vento pode ser forte por ser elevado — agasalhem bem. Leva ~45–60 min."},{"horario":"11:15–13:00","nome":"Almoço — Chelsea Market","descricao":"Um dos melhores mercados cobertos de NY dentro de uma antiga fábrica da Nabisco. Los Tacos No. 1 (você já anotou!), Lobster Place para frutos do mar, Dickson's para sanduíches artesanais.","dica":"Chegue antes do meio-dia — depois das 12h30 as filas explodem. Los Tacos tem fila grande mas vale! ~US$ 15–35 por pessoa."},{"horario":"13:00–14:00","nome":"Hudson Yards — explorar a arquitetura","descricao":"O desenvolvimento urbano mais moderno de Manhattan com prédios futuristas, jardins suspensos e a estrutura icônica do Vessel. Passeio gratuito e muito fotogênico.","dica":"Gratuito para passear pela área. O shopping The Shops at Hudson Yards é bonito para explorar com aquecimento 😄"},{"horario":"14:00–15:30","nome":"Edge ou Vessel","descricao":"Edge: mirante de vidro inclinado a 345m de altura com vista impressionante — a experiência mais moderna de mirante em NY. ~US$ 38 adulto / ~US$ 32 criança. Vessel: estrutura em espiral para escalar com ~150 degraus — mais divertido para crianças. ~US$ 20 por pessoa. VERIFIQUE status do Vessel em vesselnyc.com antes de decidir.","dica":"Se ainda não fez nenhum mirante, Edge é a escolha para hoje. Se já fez Top of the Rock no dia 25, Edge oferece perspectiva completamente diferente do West Side."},{"horario":"15:30–17:30","nome":"Cruzeiro pôr do sol (opcional)","descricao":"Se decidiu fazer o cruzeiro, este é o melhor dia — penúltimo dia da viagem, vocês já descansaram ontem e o Réveillon é amanhã. Hornblower ou Circle Line. Pôr do sol: ~16h30. Duração: ~1h30–2h.","dica":"~US$ 50–70 adulto / ~US$ 35–45 criança. Verifique se o barco tem área fechada e aquecida — essencial no frio de dezembro. Se não for fazer o cruzeiro, use o tempo para descanso no hotel."},{"horario":"17:30–19:00","nome":"Descanso no hotel — véspera do Réveillon","descricao":"Chegue ao hotel para descansar. Amanhã é o grande dia — uma boa noite de sono faz toda a diferença!","dica":""},{"horario":"19:00–21:00","nome":"Jantar — Tony's Di Napoli","descricao":"Restaurante italiano com mesmo estilo do Carmine's — porções generosas para compartilhar, ambiente animado, ótimo para família. Localizado na 43rd St, bem perto do hotel.","dica":"Reserva confirmada no OpenTable para 30/12. Porções são para compartilhar — uma entrada + um prato serve bem a família."}],"deslocamentos":["Hotel → High Line (Gansevoort St): metrô A/C/E até 14th St ou a pé ~25 min","High Line → Chelsea Market: a pé, ~5 min (Chelsea Market fica embaixo do High Line)","Chelsea Market → Hudson Yards: a pé, ~15 min pelo High Line ou rua","Hudson Yards → Edge: a pé, ~2 min (Edge fica em Hudson Yards)","Edge → Hotel: Uber ou metrô, ~15–20 min","Jantar Tony's Di Napoli → Hotel: a pé, ~5 min"],"custos":[{"label":"Almoço Chelsea Market (por pessoa)","valor":"~US$ 15–35"},{"label":"Edge (2 adultos + 1 criança)","valor":"~US$ 108"},{"label":"Cruzeiro pôr do sol — opcional (por pessoa)","valor":"~US$ 50–70"},{"label":"Jantar Tony's Di Napoli (por pessoa)","valor":"~US$ 45–60"}],"custoTotal":"~US$ 220–280 por pessoa (sem cruzeiro)"},{"num":8,"data":"2025-12-31","titulo":"Última manhã em NY e voo de volta","energia":"Leve","resumo":"Check-out do Voco Times Square com as malas no guarda-volumes do hotel para aproveitar a última manhã em Nova York. Passeio final pela Times Square, compras de souvenirs e um almoço especial de despedida. Car service privativo para o JFK às 14h, com tempo folgado para check-in internacional antes do voo de 19h10 para São Paulo. Saída do hotel: 09:00 (check-out 11h — negociar late check-out até 14h).","imagem":{"url":"https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Times_Square_April_2022_by_Don_Ramey_Logan.jpg/1280px-Times_Square_April_2022_by_Don_Ramey_Logan.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail","legenda":"Times Square, o coração vibrante de Nova York","credito":"Wikimedia Commons"},"atividades":[{"horario":"08:00–09:00","nome":"Café da manhã no hotel — com calma","descricao":"Última manhã — aproveite o café da manhã sem pressa. É o momento de relembrar os melhores momentos da viagem com a família.","dica":""},{"horario":"09:00–09:30","nome":"Check-out e guarda-volumes","descricao":"Check-out às 11h (ou late check-out negociado até 14h). Deixe as malas no guarda-volumes do hotel e saia para a última manhã leve.","dica":"Para viagem luxo, tente negociar late check-out até 14h — ofereça pagar meia diária se necessário. Facilita muito a logística do dia."},{"horario":"09:30–11:00","nome":"Última caminhada pela Times Square","descricao":"Passeio final pela região mais icônica de Nova York. Absorva a energia única do lugar — no dia 31/12 as decorações de Réveillon já estarão no auge.","dica":"Gratuito. O movimento começa a aumentar ao longo do dia em preparação para a virada. Aproveite cedo antes dos bloqueios."},{"horario":"11:00–12:00","nome":"M&M's World + compras de souvenirs","descricao":"Loja temática de 3 andares na Times Square — paraíso para o Mateus. Última chance para souvenirs, lembranças e chocolates para levar para casa.","dica":"Orçamento uma verba generosa — é difícil sair de mãos vazias com criança de 7 anos 😄"},{"horario":"12:30–14:00","nome":"Almoço especial de despedida","descricao":"Último almoço em Nova York — merece ser especial! The View (restaurante giratório do Marriott, ~US$ 60–80/pessoa) ou Le Bernardin (3 estrelas Michelin, frutos do mar, ~US$ 150–200/pessoa). Reserve com antecedência.","dica":"Ou, mais descontraído: Junior's para o cheesecake de despedida — deixe o Mateus escolher!"},{"horario":"14:00–14:30","nome":"Pegar malas e aguardar car service","descricao":"Pegue as malas no guarda-volumes e aguarde o car service privativo no lobby.","dica":""},{"horario":"14:30–16:00","nome":"Transfer para o JFK","descricao":"Car service privativo pré-agendado (Blacklane ou Dial 7) saindo às 14h30. No dia 31/12, o trânsito começa a ficar caótico com bloqueios para o Réveillon a partir das 14h.","dica":"Planeje 75–90 min de viagem. Saia até as 14h30 no máximo para chegar às 16h com folga. Reserve o car service com antecedência."},{"horario":"16:00–19:10","nome":"Check-in e embarque JFK","descricao":"Chegada no JFK com ~3 horas de antecedência para voo internacional. Check-in, despacho de bagagens, controle de passaportes e embarque.","dica":"Voo internacional exige chegar com 3h de antecedência. Use esse tempo para última refeição no aeroporto ou sala VIP se disponível."},{"horario":"19:10–07:00","nome":"Voo JFK → GRU (LATAM 8181)","descricao":"Voo de volta para São Paulo-Guarulhos. Duração ~10h. Chegada em 01/01/2026 às 07h.","dica":"Conexão GRU→GYN às 11h40 — folga confortável de ~4h40 em Guarulhos."}],"deslocamentos":["Voco Times Square → JFK: car service privativo, ~75–90 min no dia 31/12, ~US$ 110–150","JFK → GRU: voo LATAM 8181, ~10h","GRU → GYN: voo LATAM 3266, ~1h30"],"custos":[{"label":"Car service Hotel → JFK","valor":"US$ 110–150"},{"label":"Almoço despedida — The View (por pessoa)","valor":"~US$ 60–80"},{"label":"Souvenirs e M&M's World","valor":"a definir"}],"custoTotal":"~US$ 180–240 por pessoa (sem compras)"}],"heroImage":"","marcaTexto":"Clube do Viajante","marcaHTML":"Clube do <span>Viajante</span>","_slug":"membro-new-york-dm9kd"};
+</script>
+<script>
+/* ════════════════════════════════════════════════════════════════════
+   Renderização do roteiro. Lê ROTEIRO_DATA (mesmo formato dos modelos
+   anteriores). Campos de texto aceitam HTML simples (negrito, <br>),
+   como antes.
+   ════════════════════════════════════════════════════════════════════ */
+const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const txt = s => String(s == null ? '' : s).replace(/<[^>]*>/g, ' ').replace(/\s+/g, ' ').trim();     // texto puro
+const noEmoji = s => String(s == null ? '' : s).replace(/[\p{Extended_Pictographic}\u{1F1E6}-\u{1F1FF}️‍⃣]/gu, '').replace(/[ \t]{2,}/g, ' ').trim();
+const rich = s => noEmoji(s);                                                                         // HTML confiável do gerador
+const WD = ['dom','seg','ter','qua','qui','sex','sáb'];
+const MES = ['jan','fev','mar','abr','mai','jun','jul','ago','set','out','nov','dez'];
+const isoOk = iso => /^\d{4}-\d{2}-\d{2}/.test(String(iso || ''));
+const dt = iso => { const [y,m,d] = String(iso).slice(0,10).split('-').map(Number); return new Date(Date.UTC(y,m-1,d)); };
+function fmtDateBR(iso) { if (!iso) return ''; const p = String(iso).split('-'); return p.length === 3 ? p[2]+'/'+p[1]+'/'+p[0] : iso; }
+const dShort = iso => isoOk(iso) ? String(iso).slice(8,10) + '/' + String(iso).slice(5,7) : esc(iso);
+const wd = iso => isoOk(iso) ? WD[dt(iso).getUTCDay()] : '';
+const dLong = iso => { if (!isoOk(iso)) return esc(iso || ''); const x = dt(iso); return wd(iso) + ', ' + x.getUTCDate() + ' ' + MES[x.getUTCMonth()]; };
+const hh = h => esc(String(h || '').replace(/^(\d{1,2}):(\d{2})$/, '$1h$2'));
+const pad2 = n => String(n).padStart(2, '0');
+const hojeSP = () => new Date(Date.now() - 3 * 3600e3).toISOString().slice(0, 10);   // America/Sao_Paulo (-03:00 fixo)
+
+let D = {};
+function cityOf(iso) {
+  const c = [];
+  (D.hospedagem || []).slice().sort((a,b) => String(a.checkin||'').localeCompare(String(b.checkin||''))).forEach(h => {
+    if (h.cidade && h.checkin && h.checkout && h.checkin <= iso && iso <= h.checkout && c[c.length-1] !== h.cidade) c.push(h.cidade);
+  });
+  return c.join(' → ');
+}
+// Últimas duas palavras do título em itálico dourado (assinatura visual)
+function titleHtml(t) {
+  const s = noEmoji(txt(t));
+  const w = s.split(' ');
+  if (w.length < 3) return esc(s);
+  return esc(w.slice(0,-2).join(' ')) + ' <em class="g">' + esc(w.slice(-2).join(' ')) + '</em>';
+}
+function marcaHTML() { return D.marcaHTML || 'Travel <span>Concierge</span>'; }
+function marcaTexto() { return D.marcaTexto || 'Travel Concierge'; }
+
+/* ── Botão copiar (localizador, confirmação) ─────────────────────────── */
+function copyBtn(v) { return '<button type="button" class="copy" data-copy="' + esc(v) + '">Copiar</button>'; }
+document.addEventListener('click', e => {
+  const b = e.target.closest('[data-copy]'); if (!b) return;
+  const v = b.getAttribute('data-copy');
+  const done = ok => { b.textContent = ok ? 'Copiado' : 'Selecionado'; b.classList.toggle('ok', ok); setTimeout(() => { b.textContent = 'Copiar'; b.classList.remove('ok'); }, 1800); };
+  const sel = () => { const el = b.previousElementSibling; if (el) { const r = document.createRange(); r.selectNodeContents(el); const s = getSelection(); s.removeAllRanges(); s.addRange(r); } done(false); };
+  try { navigator.clipboard.writeText(v).then(() => done(true), sel); } catch (err) { sel(); }
+});
+
+/* ── Rotas: Google Maps e Waze ───────────────────────────────────────── */
+// Com coordenadas (lat/lng preenchidos no concierge) a rota é exata.
+// Sem coordenadas, o lugar sai do nome da atividade e ganha a cidade do dia.
+const FIM = '(?![\\p{L}\\p{N}])';
+const SEM_DESTINO = new RegExp('^(voo|descanso|almoço com|show|parada|café da manhã|segurança|caminhada|check-in \\+|check-in gol|desembarque gru|hotel|transfer|livre|tempo livre|custos|dicas|observações|checklist|encerramento)' + FIM, 'iu');
+const GENERICO = new RegExp('^(check-in|almoço|jantar|desembarque|trem|rer|malas|sala vip|táxi|transfer|chegada|saída)' + FIM, 'iu');
+const VAGO = new RegExp('(^(check-in|hotel|(gru )?t\\d\\w*)' + FIM + ')|^casa$|lounge|sala vip|a definir', 'iu');
+function lugar(nome) {
+  let n = noEmoji(txt(nome)).replace(/\(.*?\)/g, '').replace(/\|.*$/, '').replace(/Loc\..*$/i, '').trim();
+  if (!n || SEM_DESTINO.test(n)) return '';
+  if (n.includes('·')) {
+    const [a, b] = n.split('·').map(x => x.trim());
+    n = GENERICO.test(a) ? b : a;
+  }
+  if (n.includes('→')) {
+    const parts = n.split('→').map(x => x.trim());
+    const fim = parts[parts.length - 1];
+    if (/^[a-zà-ú]/.test(fim)) {
+      if (/^(táxi|voo|trem|transfer)/i.test(parts[0])) return '';
+      n = parts[0];
+    } else n = fim;
+  }
+  n = n.split('+')[0].trim();
+  if (!n || /^[a-zà-ú]/.test(n) || VAGO.test(n)) return '';
+  return n;
+}
+function cidadesConhecidas() {
+  const s = new Set();
+  (D.hospedagem || []).forEach(h => { if (h.cidade) s.add(String(h.cidade).trim()); });
+  return [...s];
+}
+function contextoDia(d) {
+  const cid = cidadesConhecidas();
+  const estadia = isoOk(d.data) ? cityOf(d.data).split(' → ').filter(Boolean) : [];
+  const titulo = txt(d.titulo);
+  const excursao = cid.find(c => titulo.includes(c) && !estadia.includes(c)) || '';
+  return { estadia, excursao, atual: estadia[0] || '' };
+}
+function consulta(l, cidade) {
+  if (!l) return '';
+  if (!cidade || /aeroporto/i.test(l) || l.includes(cidade)) return l;
+  return l + ', ' + cidade;
+}
+function consultaAtividade(a, ctx) {
+  const nome = noEmoji(txt(a.nome));
+  if (/^voo/i.test(nome) && ctx.estadia[1]) ctx.atual = ctx.estadia[1];
+  const l = lugar(nome);
+  if (ctx.excursao && l === ctx.excursao) ctx.atual = ctx.excursao;
+  const q = consulta(l, ctx.atual);
+  if (ctx.excursao && /volta/i.test(nome)) ctx.atual = ctx.estadia[0] || '';
+  return q;
+}
+function consultaDeslocamento(rota, ctx) {
+  const partes = rota.split('→').map(x => x.trim());
+  if (partes.length < 2) return '';
+  if (/^aeroporto/i.test(partes[0]) && ctx.estadia[1]) ctx.atual = ctx.estadia[1];
+  if (ctx.excursao && rota.includes(ctx.excursao)) ctx.atual = ctx.excursao;
+  const ult = partes[partes.length - 1];
+  const q = consulta(lugar(ult), ctx.atual);
+  if (ctx.excursao && ctx.atual === ctx.excursao && !rota.includes(ctx.excursao) && /atocha|hotel|esta[cç][aã]o/i.test(ult)) ctx.atual = ctx.estadia[0] || '';
+  return q;
+}
+const temCoord = a => a && a.lat !== undefined && a.lat !== '' && a.lng !== undefined && a.lng !== '' && !isNaN(parseFloat(a.lat)) && !isNaN(parseFloat(a.lng));
+const PIN = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C8.1 2 5 5.1 5 9c0 5.3 7 13 7 13s7-7.7 7-13c0-3.9-3.1-7-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>';
+// dest/orig: { q: texto da busca, ll: "lat,lng" opcional, rotulo }
+function navHtml(dest, orig, compacto) {
+  if (!dest || !(dest.q || dest.ll)) return '';
+  const alvo = encodeURIComponent(dest.ll || dest.q);
+  const daOrigem = orig && (orig.ll || orig.q) ? '&origin=' + encodeURIComponent(orig.ll || orig.q) : '';
+  const dir = 'https://www.google.com/maps/dir/?api=1' + daOrigem + '&destination=' + alvo;
+  const waze = dest.ll ? 'https://waze.com/ul?ll=' + encodeURIComponent(dest.ll) + '&navigate=yes' + (orig && orig.ll ? '&from=' + encodeURIComponent(orig.ll) : '')
+                       : 'https://waze.com/ul?q=' + alvo + '&navigate=yes';
+  const L = (href, t, cls) => '<a class="nb' + (cls ? ' ' + cls : '') + '" href="' + esc(href) + '" target="_blank" rel="noopener">' + t + '</a>';
+  if (compacto) {
+    return '<div class="nav c"><div class="nbs">' + L('https://www.google.com/maps/search/?api=1&query=' + alvo, 'Maps') + L(waze, 'Waze', 'waze') + '</div></div>';
+  }
+  const rot = (orig && orig.rotulo ? esc(orig.rotulo) + ' → ' : '') + esc(dest.rotulo || dest.q);
+  return '<div class="nav"><span class="dest">' + PIN + '<span>' + rot + '</span></span><div class="nbs">' +
+    L(dir + '&travelmode=walking', 'A pé') + L(dir + '&travelmode=driving', 'Carro') + L(dir + '&travelmode=transit', 'Transporte') + L(waze, 'Waze', 'waze') + '</div></div>';
+}
+
+/* ── Capa ────────────────────────────────────────────────────────────── */
+function renderCapa() {
+  document.getElementById('brand').innerHTML = marcaHTML();
+  document.getElementById('footer-brand').innerHTML = marcaHTML();
+  if (D.heroImage) {
+    const url = String(D.heroImage).replace(/["\\\n\r]/g, '');
+    document.getElementById('topo').style.backgroundImage =
+      'linear-gradient(180deg,rgba(11,13,15,.55) 0%,rgba(11,13,15,.62) 40%,rgba(11,13,15,.94) 100%),url("' + url + '")';
+  }
+  const titulo = noEmoji(txt(D.titulo || 'Roteiro'));
+  const partes = titulo.split(' & ');
+  const h1 = partes.length > 1 ? esc(partes[0]) + ' <em class="g">&amp; ' + esc(partes.slice(1).join(' & ')) + '</em>' : titleHtml(titulo);
+  const pills = (D.pills || []).map(p => noEmoji(txt(p))).filter(Boolean);
+  document.getElementById('cover').innerHTML =
+    '<span class="eyebrow">' + esc(noEmoji(txt(D.eyebrow || marcaTexto()))) + '</span>' +
+    '<h1>' + h1 + '</h1>' +
+    (D.subtitulo ? '<p class="sub">' + esc(noEmoji(txt(D.subtitulo))) + '</p>' : '') +
+    (pills.length ? '<div class="facts">' + pills.map(p => '<span class="tnum">' + esc(p) + '</span>').join('') + '</div>' : '');
+}
+
+/* ── Barra de navegação (seções + dias) ──────────────────────────────── */
+function renderBarra() {
+  const sec = [['#visao-geral','Geral']];
+  if ((D.voos || []).length) sec.push(['#voos','Voos']);
+  if ((D.hospedagem || []).length) sec.push(['#hospedagem','Hotel']);
+  if ((D.servicos || []).length) sec.push(['#servicos','Reservas']);
+  if ((D.documentos || []).length || D._slug) sec.push(['#documentos','Docs']);
+  let h = sec.map(([href, l]) => '<a class="chip sec" href="' + href + '">' + l + '</a>').join('');
+  if ((D.dias || []).length) {
+    h += '<span class="sep" aria-hidden="true"></span>' + D.dias.map(d => {
+      const n = d.num != null ? d.num : '';
+      return '<a class="chip" id="day-nav-' + esc(n) + '" href="#day-' + esc(n) + '">' +
+        (isoOk(d.data) ? wd(d.data) + '<b>' + String(d.data).slice(8,10) + '</b>' : 'Dia<b>' + esc(n) + '</b>') + '</a>';
+    }).join('') + '<span class="sep" aria-hidden="true"></span>';
+  }
+  document.getElementById('bar').innerHTML = h;
+}
+
+/* ── Visão geral ─────────────────────────────────────────────────────── */
+function renderVisao() {
+  document.getElementById('overview-grid').innerHTML = (D.visaoGeral || []).map(c =>
+    '<div class="' + esc(c.variant || '') + '"><span class="lb">' + rich(c.label) + '</span><span class="vl">' + rich(c.value) + '</span></div>').join('');
+  if ((D.visaoGeral || []).length === 0) document.getElementById('overview-grid').hidden = true;
+  const obs = document.getElementById('obs-text');
+  if (D.obs) { obs.innerHTML = rich(D.obs); obs.hidden = false; }
+  if (!(D.visaoGeral || []).length && !D.obs) document.getElementById('visao-geral').hidden = true;
+}
+
+/* ── Voos ────────────────────────────────────────────────────────────── */
+function buildVooCard(v, grupo) {
+  const pend = /reservar|a confirmar/i.test((v.cia || '') + ' ' + (v.conexao || ''));
+  const conexaoTxt = v.conexao && !/reservar|sugerido/i.test(v.conexao) ? v.conexao : '';
+  const chegaOutroDia = v.dataChegada && v.data && v.dataChegada !== v.data;
+  const foot = [];
+  if (v.pnr) foot.push('<span class="code">Localizador <b>' + esc(v.pnr) + '</b>' + copyBtn(v.pnr) + '</span>');
+  if (conexaoTxt) foot.push('<span>Conexão: ' + rich(conexaoTxt) + '</span>');
+  return grupo + '<article class="flight">' +
+    '<div class="meta"><span><b>' + (v.data ? dLong(v.data) : 'Data a confirmar') + '</b> · ' + rich(v.cia || 'Companhia a confirmar') +
+      (v.nvoo ? ' ' + esc(v.nvoo) : '') + (v.classe ? ' · ' + esc(v.classe) : '') + '</span>' +
+      (pend ? '<span class="tag warn">' + esc(/sugerido/i.test(v.conexao || '') ? v.conexao : 'A reservar') + '</span>' : '') + '</div>' +
+    '<div class="ap"><span class="iata">' + esc(v.origemIata || '???') + '</span><span class="time">' + (hh(v.horaPartida) || '—') + '</span><span class="nm">' + rich(v.origemNome || '') + '</span></div>' +
+    '<span class="arrow" aria-hidden="true">→</span>' +
+    '<div class="ap r"><span class="iata">' + esc(v.destinoIata || '???') + '</span><span class="time">' + (hh(v.horaChegada) || '—') + (chegaOutroDia ? ' <small>' + dShort(v.dataChegada) + '</small>' : '') + '</span><span class="nm">' + rich(v.destinoNome || '') + '</span></div>' +
+    (foot.length ? '<div class="foot">' + foot.join('') + '</div>' : '') +
+    '</article>';
+}
+function renderVoos() {
+  const voos = (D.voos || []).slice().sort((a,b) => ((a.data||'')+' '+(a.horaPartida||'')).localeCompare((b.data||'')+' '+(b.horaPartida||'')));
+  if (!voos.length) return;
+  let ultimo = '';
+  document.getElementById('voos-container').innerHTML = voos.map(v => {
+    let g = '';
+    const tipo = v.tipo === 'volta' ? 'volta' : 'ida';
+    if (tipo !== ultimo) { ultimo = tipo; g = '<div class="leg-group">' + (tipo === 'ida' ? '🛫 Ida' : '🛬 Volta') + '</div>'; }
+    return buildVooCard(v, g);
+  }).join('');
+  document.getElementById('voos').hidden = false;
+}
+
+/* ── Hospedagem ──────────────────────────────────────────────────────── */
+function buildHotelCard(h) {
+  const n = parseInt(h.noites, 10);
+  const linha = [h.checkin ? 'Check-in ' + dLong(h.checkin) : '', h.checkout ? 'check-out ' + dLong(h.checkout) : '', h.hospedes ? esc(h.hospedes) + (/^\d+$/.test(String(h.hospedes).trim()) ? (String(h.hospedes).trim() === '1' ? ' hóspede' : ' hóspedes') : '') : ''].filter(Boolean).join(' · ');
+  return '<div class="stay"><div class="n tnum">' + (n ? n + '<small>' + (n > 1 ? 'noites' : 'noite') + '</small>' : '') + '</div>' +
+    '<h3>' + (h.cidade ? esc(h.cidade) + ' · ' : '') + rich(h.nome || 'Hotel') + '</h3>' +
+    (linha ? '<p class="tnum">' + linha + '</p>' : '') +
+    (h.conf ? '<p><span class="code">Confirmação <b>' + esc(h.conf) + '</b>' + copyBtn(h.conf) + '</span></p>' : '') + '</div>';
+}
+function renderHospedagem() {
+  const hs = (D.hospedagem || []).slice().sort((a,b) => String(a.checkin||'').localeCompare(String(b.checkin||'')));
+  if (!hs.length) return;
+  document.getElementById('hospedagem-container').innerHTML = hs.map(buildHotelCard).join('');
+  document.getElementById('hospedagem').hidden = false;
+}
+
+/* ── Reservas e serviços ─────────────────────────────────────────────── */
+function buildServCard(s) {
+  const b = txt(s.badge);
+  const cls = /já|urgente|pendente|reservar já/i.test(b) ? 'warn' : /confirmad|reservad|pago|ok|emitid|inclu/i.test(b) ? 'ok' : 'gold';
+  return '<div><b>' + rich(s.nome || '') + '</b>' + (b ? '<span class="tag ' + cls + '">' + esc(noEmoji(b)) + '</span>' : '') +
+    (s.meta ? '<span class="m">' + rich(s.meta) + '</span>' : '') + '</div>';
+}
+function renderServicos() {
+  if (!(D.servicos || []).length) return;
+  document.getElementById('servicos-grid').innerHTML = D.servicos.map(buildServCard).join('');
+  document.getElementById('servicos').hidden = false;
+}
+
+/* ── Dia a dia ───────────────────────────────────────────────────────── */
+// Foto do dia (opcional): d.imagem = "url" ou { url, legenda, credito }
+function picHtml(d) {
+  const im = d.imagem;
+  if (!im) return '';
+  const o = typeof im === 'string' ? { url: im } : im;
+  const url = String(o.url || '').replace(/["\\\n\r<>]/g, '');
+  if (!/^https:\/\//i.test(url)) return '';
+  const leg = o.legenda ? noEmoji(txt(o.legenda)) : '';
+  const cr = o.credito ? noEmoji(txt(o.credito)) : '';
+  return '<span class="pic"><img src="' + url + '" alt="' + esc(leg || txt(d.titulo || '')) + '" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.parentNode.remove()">' +
+    (leg || cr ? '<span class="cap">' + esc(leg) + (cr ? '<span class="cr">Foto: ' + esc(cr) + '</span>' : '') + '</span>' : '') + '</span>';
+}
+function buildDayBlock(d) {
+  let resumo = rich(d.resumo || '');
+  let saida = '';
+  const m = resumo.match(/\s*(Saída d[eo] [^:<]+):\s*([0-9]{1,2}h[0-9]{0,2}|[0-9]{1,2}:[0-9]{2})\.?/i);
+  if (m) { saida = m[1].trim() + ' às ' + m[2].replace(':', 'h'); resumo = resumo.replace(m[0], ' ').trim(); }
+  const ctxA = contextoDia(d), ctxD = contextoDia(d);
+  const ativs = d.atividades || [];
+  // Destino de cada atividade: coordenada se houver, senão nome + cidade
+  const alvos = ativs.map(a => {
+    const q = consultaAtividade(a, ctxA);
+    const rotulo = lugar(a.nome) || noEmoji(txt(a.nome));
+    if (temCoord(a)) return { ll: parseFloat(a.lat) + ',' + parseFloat(a.lng), q, rotulo };
+    return q ? { q, rotulo } : null;
+  });
+  const acts = ativs.map((a, i) => {
+    const [ini, fim] = String(a.horario || '').split(/\s*[–—-]\s*/);
+    const dest = alvos[i];
+    const orig = i > 0 ? alvos[i - 1] : null;
+    // Mesmo ponto (mesmas coordenadas ou mesmo lugar) não gera rota
+    const igual = dest && orig && ((dest.ll && dest.ll === orig.ll) || (!dest.ll && dest.q === orig.q));
+    return '<li class="act"><div class="t">' + esc(ini || '') + (fim ? '<small>até ' + esc(fim) + '</small>' : '') + '</div><div>' +
+      '<h3>' + rich(a.nome || '') + '</h3>' + (a.descricao ? '<div class="d">' + rich(a.descricao) + '</div>' : '') +
+      (a.dica ? '<div class="tip">' + rich(a.dica) + '</div>' : '') +
+      (igual ? '' : navHtml(dest, orig, false)) + '</div></li>';
+  }).join('');
+  const moves = (d.deslocamentos || []).map(s0 => {
+    const s = rich(s0);
+    const plano = txt(s);
+    const i = plano.indexOf(':');
+    const rota = i > 0 ? plano.slice(0, i) : plano;
+    const q = consultaDeslocamento(rota, ctxD);
+    const corpo = i > 0 && s === esc(plano) ? '<b>' + esc(rota) + '</b>' + esc(plano.slice(i)) : (i > 0 && !/<[a-z]/i.test(s) ? '<b>' + esc(rota) + '</b>' + esc(plano.slice(i)) : s);
+    return '<li><div>' + corpo + '</div>' + navHtml(q ? { q } : null, null, true) + '</li>';
+  }).join('');
+  const custos = (d.custos || []).map(c => '<tr><td>' + rich(c.label) + '</td><td>' + rich(c.valor) + '</td></tr>').join('');
+  const custosHtml = custos || d.custoTotal ? '<div><div class="sub-h">Custos estimados</div><table class="costs">' + custos +
+    (d.custoTotal ? '<tr class="total"><td>Total estimado</td><td>' + rich(d.custoTotal) + '</td></tr>' : '') + '</table></div>' : '';
+  const num = d.num != null ? d.num : '';
+  const cidade = isoOk(d.data) ? cityOf(d.data) : '';
+  const eyebrow = ['Dia ' + pad2(num), d.data ? dLong(d.data) : '', esc(cidade)].filter(Boolean).join(' · ');
+  const aberto = isoOk(d.data) && String(d.data).slice(0,10) === hojeSP();
+  const pills = (saida ? '<span class="pill solid tnum">' + esc(saida) + '</span>' : '') +
+    (energiaTxt(d.energia) ? '<span class="pill">' + esc(energiaTxt(d.energia)) + '</span>' : '') +
+    (d.custoTotal ? '<span class="pill tnum">' + esc(txt(d.custoTotal)) + '</span>' : '') +
+    (ativs.length ? '<span class="more">' + ativs.length + (ativs.length > 1 ? ' atividades' : ' atividade') + '</span>' : '');
+  return '<section class="day' + (aberto ? ' open' : '') + '" id="day-' + esc(num) + '">' +
+    '<button type="button" class="day-h" aria-expanded="' + aberto + '" aria-controls="day-' + esc(num) + '-c"><span class="wrap">' +
+      '<span class="top"><span class="eyebrow">' + eyebrow + '</span><span class="chev" aria-hidden="true"></span></span>' +
+      picHtml(d) +
+      '<span class="h2">' + titleHtml(d.titulo || ('Dia ' + num)) + '</span>' +
+      (resumo ? '<span class="sum">' + resumo + '</span>' : '') +
+      (pills ? '<span class="row">' + pills + '</span>' : '') +
+    '</span></button>' +
+    '<div class="day-c" id="day-' + esc(num) + '-c"' + (aberto ? '' : ' hidden') + '><div class="wrap">' +
+      (acts ? '<ol class="agenda">' + acts + '</ol>' : '') +
+      (moves || custosHtml ? '<div class="subgrid">' + (moves ? '<div><div class="sub-h">Deslocamentos</div><ul class="moves">' + moves + '</ul></div>' : '') + custosHtml + '</div>' : '') +
+    '</div></div></section>';
+}
+// "🟢 Leve" → "Ritmo leve"; "🎉 Agenda Livre" fica como está
+function energiaTxt(e) {
+  const s = noEmoji(txt(e));
+  if (!s) return '';
+  return /^(leve|moderad|intens|tranquil|pesad|puxad)/i.test(s) ? 'Ritmo ' + s.charAt(0).toLowerCase() + s.slice(1) : s;
+}
+function setDia(sec, abrir) {
+  if (!sec) return;
+  const b = sec.querySelector('.day-h'), c = sec.querySelector('.day-c');
+  sec.classList.toggle('open', abrir); b.setAttribute('aria-expanded', abrir); c.hidden = !abrir;
+  atualizarBotaoTodos();
+}
+function toggleDay(btn) { const sec = btn.closest('.day'); setDia(sec, !sec.classList.contains('open')); }
+function jumpToDay(n) { const sec = document.getElementById('day-' + n); if (!sec) return; setDia(sec, true); sec.scrollIntoView({ behavior: 'smooth', block: 'start' }); }
+function atualizarBotaoTodos() {
+  const dias = [...document.querySelectorAll('.day')];
+  const btn = document.getElementById('toggle-all');
+  if (btn) btn.textContent = dias.length && dias.every(x => x.classList.contains('open')) ? 'Fechar todos os dias' : 'Abrir todos os dias';
+}
+function renderDias() {
+  if (!(D.dias || []).length) return;
+  document.getElementById('timeline').innerHTML = D.dias.map(buildDayBlock).join('');
+  document.getElementById('roteiro').hidden = false;
+  document.querySelectorAll('.day-h').forEach(b => b.addEventListener('click', () => toggleDay(b)));
+  document.getElementById('toggle-all').addEventListener('click', () => {
+    const dias = [...document.querySelectorAll('.day')];
+    const abrir = !dias.every(x => x.classList.contains('open'));
+    dias.forEach(x => setDia(x, abrir));
+  });
+  document.getElementById('bar').addEventListener('click', e => {
+    const a = e.target.closest('a[href^="#day-"]'); if (!a) return;
+    setDia(document.getElementById(a.getAttribute('href').slice(1)), true);
+  });
+  const h = (location.hash || '').match(/^#day-(\d+)$/);
+  if (h) setTimeout(() => jumpToDay(h[1]), 50);
+}
+// Destaca na barra a seção ou o dia visível
+function updateDayNav() {
+  const chips = [...document.querySelectorAll('#bar .chip')];
+  const alvos = chips.map(c => document.getElementById(c.getAttribute('href').slice(1))).filter(Boolean);
+  if (!('IntersectionObserver' in window) || !alvos.length) return;
+  const io = new IntersectionObserver(es => es.forEach(e => {
+    if (!e.isIntersecting) return;
+    chips.forEach(c => c.classList.toggle('on', c.getAttribute('href') === '#' + e.target.id));
+    const on = chips.find(c => c.classList.contains('on'));
+    const bar = document.querySelector('#bar');
+    if (on && bar) bar.scrollTo({ left: on.offsetLeft - bar.clientWidth / 2 + on.clientWidth / 2, behavior: 'smooth' });
+  }), { rootMargin: '-30% 0px -65% 0px' });
+  alvos.forEach(s => io.observe(s));
+}
+
+/* ════════════════════════════════════════════════════════════════════
+   Pasta de documentos — anexos salvos via proxy (docs-meta.json no
+   repositório roteiros). Mesmas rotas e mesmo formato dos modelos
+   anteriores: /roteiros/doc-upload (GET/POST/DELETE) e /roteiros/doc-meta.
+   ════════════════════════════════════════════════════════════════════ */
+const PROXY = 'https://cdv-proxy-production.up.railway.app';
+// _docsUploadados: { docId: [ {nome, rawUrl, mediaType, fileId}, ... ] }
+let _docsUploadados = {};
+let _docsList = [];
+const _confirmando = {};   // docId -> índice do arquivo (ou 'card') aguardando confirmação
+let _adicionando = false;
+
+async function _metaGet(slug) {
+  try {
+    const r = await fetch(PROXY + '/roteiros/doc-upload?slug=' + encodeURIComponent(slug) + '&_=' + Date.now());
+    const d = await r.json();
+    return (d.ok && d.docs) ? d.docs : {};
+  } catch (e) { return {}; }
+}
+async function _metaSave(slug, meta) {
+  try {
+    await fetch(PROXY + '/roteiros/doc-meta', {
+      method: 'POST', headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ slug, meta })
+    });
+  } catch (e) {}
+}
+const FILE_ICO = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8zm-1 7V3.5L18.5 9z"/></svg>';
+const UP_ICO = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>';
+function _fileListHtml(docId) {
+  const files = _docsUploadados[docId] || [];
+  return files.map((f, fi) => {
+    if (_confirmando[docId] === fi) {
+      return '<div class="ask"><span>Remover “' + esc(f.nome) + '”?</span>' +
+        '<button type="button" class="yes" data-act="rmfile-ok" data-doc="' + esc(docId) + '" data-i="' + fi + '">Remover</button>' +
+        '<button type="button" class="no" data-act="cancel" data-doc="' + esc(docId) + '">Cancelar</button></div>';
+    }
+    return '<div class="file">' + FILE_ICO + '<a href="' + esc(f.rawUrl) + '" target="_blank" rel="noopener" title="' + esc(f.nome) + '">' + esc(f.nome) + '</a>' +
+      '<button type="button" class="x" data-act="rmfile" data-doc="' + esc(docId) + '" data-i="' + fi + '" aria-label="Remover ' + esc(f.nome) + '">Remover</button></div>';
+  }).join('');
+}
+function _badgeHtml(doc) {
+  const n = (_docsUploadados[doc.docId] || []).length;
+  if (n && (!doc.badge || doc.badgeClass === 'pending')) return '<span class="tag ok">Anexado</span>';
+  if (!doc.badge) return '';
+  const cls = doc.badgeClass === 'badge-coral' ? 'warn' : doc.badgeClass === 'badge-green' ? 'ok' : 'gold';
+  return '<span class="tag ' + cls + '">' + esc(noEmoji(txt(doc.badge))) + '</span>';
+}
+function _atualizarBadge(docId) {
+  const el = document.getElementById('badge-' + docId);
+  const doc = _docsList.find(d => d.docId === docId);
+  if (el && doc) el.innerHTML = _badgeHtml(doc);
+}
+function _cardHtml(doc) {
+  const id = doc.docId;
+  const pedeCard = _confirmando[id] === 'card';
+  return '<div class="doc" id="doccard-' + esc(id) + '">' +
+    '<div class="h"><b>' + rich(doc.titulo || '') + '</b><span id="badge-' + esc(id) + '">' + _badgeHtml(doc) + '</span></div>' +
+    (doc.meta ? '<span class="m">' + rich(doc.meta) + '</span>' : '') +
+    '<div class="files" id="upload-status-' + esc(id) + '">' + _fileListHtml(id) + '</div>' +
+    '<span class="status" id="uploading-' + esc(id) + '" hidden></span>' +
+    (pedeCard
+      ? '<div class="ask"><span>Remover o cartão “' + esc(txt(doc.titulo)) + '” e os arquivos dele?</span>' +
+        '<button type="button" class="yes" data-act="rmcard-ok" data-doc="' + esc(id) + '">Remover</button>' +
+        '<button type="button" class="no" data-act="cancel" data-doc="' + esc(id) + '">Cancelar</button></div>'
+      : '<div class="acts"><button type="button" class="up" data-act="upload" data-doc="' + esc(id) + '">' + UP_ICO + 'Anexar arquivos</button>' +
+        '<button type="button" class="rmcard" data-act="rmcard" data-doc="' + esc(id) + '">Remover cartão</button></div>') +
+    '<input class="doc-input" type="file" multiple id="input-' + esc(id) + '" data-doc="' + esc(id) + '" accept=".pdf,.jpg,.jpeg,.png,.webp,.heic">' +
+    '</div>';
+}
+function _redrawDocs() {
+  document.getElementById('docs-grid').innerHTML = _docsList.map(_cardHtml).join('');
+  document.getElementById('docs-add').innerHTML = _adicionando
+    ? '<form class="addform" id="addform"><label for="novo-doc">Nome do documento</label><input id="novo-doc" type="text" maxlength="80" placeholder="Ex.: Ingresso do museu" autocomplete="off">' +
+      '<button type="submit" class="yes">Adicionar</button><button type="button" class="no" data-act="add-cancel">Cancelar</button></form>'
+    : '<button type="button" class="addbtn" data-act="add">+ Adicionar documento</button>';
+  if (_adicionando) { const i = document.getElementById('novo-doc'); if (i) i.focus(); }
+}
+function _redrawCard(docId) {
+  const el = document.getElementById('doccard-' + docId);
+  const doc = _docsList.find(d => d.docId === docId);
+  if (el && doc) el.outerHTML = _cardHtml(doc); else _redrawDocs();
+}
+async function carregarDocsUpload(slug) {
+  const meta = await _metaGet(slug);
+  const deletedCards = new Set(meta._deletedCards || []);
+  const extraCards = meta._extraCards || [];
+  _docsList = (_docsList.length ? _docsList : (D.documentos || []).map((d, i) => ({ ...d, docId: d.docId || ('doc_' + i) })))
+    .filter(d => !deletedCards.has(d.docId));
+  const existingIds = new Set(_docsList.map(d => d.docId));
+  for (const ex of extraCards) if (!existingIds.has(ex.docId)) _docsList.push(ex);
+  _docsUploadados = {};
+  Object.entries(meta).forEach(([fileName, info]) => {
+    if (fileName.startsWith('_')) return;
+    const fileId = fileName.replace(/\.[^.]+$/, '');
+    const docId = fileId.replace(/_\d+$/, '');
+    const rawUrl = 'https://raw.githubusercontent.com/davileles/roteiros/main/' + slug + '/docs/' + fileName;
+    if (!_docsUploadados[docId]) _docsUploadados[docId] = [];
+    if (!_docsUploadados[docId].some(x => x.fileId === fileId))
+      _docsUploadados[docId].push({ nome: (info && info.nome) || fileName, rawUrl, mediaType: (info && info.mediaType) || '', fileId });
+  });
+  _redrawDocs();
+}
+function renderDocCards(documentos) {
+  _docsList = documentos.map((doc, i) => ({ ...doc, docId: doc.docId || ('doc_' + i) }));
+  _redrawDocs();
+  if (D._slug) carregarDocsUpload(D._slug);
+}
+function triggerUpload(docId) { const el = document.getElementById('input-' + docId); if (el) el.click(); }
+function _status(docId, msg, erro) {
+  const el = document.getElementById('uploading-' + docId); if (!el) return;
+  el.textContent = msg || ''; el.hidden = !msg; el.classList.toggle('err', !!erro);
+}
+async function handleDocUpload(docId, nomeDoc, input) {
+  // multi-arquivo: envia em série (evita conflito de SHA no docs-meta.json)
+  const selecionados = Array.from(input.files || []);
+  if (!selecionados.length) return;
+  const slug = D._slug;
+  if (!slug) { _status(docId, 'Este roteiro ainda não foi publicado, então não dá para anexar arquivos.', true); input.value = ''; return; }
+  const maxMB = 8;
+  const grandes = selecionados.filter(f => f.size > maxMB * 1024 * 1024);
+  const fila = selecionados.filter(f => f.size <= maxMB * 1024 * 1024);
+  const erros = grandes.map(f => f.name + ' passa de ' + maxMB + ' MB e não foi enviado.');
+  for (let i = 0; i < fila.length; i++) {
+    const file = fila[i];
+    _status(docId, fila.length > 1 ? 'Enviando ' + (i + 1) + ' de ' + fila.length + '…' : 'Enviando…');
+    const ext = file.name.split('.').pop().toLowerCase();
+    const fileId = docId + '_' + (Date.now() + i);
+    const fileName = fileId + '.' + ext;
+    try {
+      const b64 = await new Promise((res, rej) => { const r = new FileReader(); r.onload = () => res(String(r.result).split(',')[1]); r.onerror = rej; r.readAsDataURL(file); });
+      const resp = await fetch(PROXY + '/roteiros/doc-upload', {
+        method: 'POST', headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ slug, docId: fileName, nome: file.name, tipo: ext, base64: b64, mediaType: file.type })
+      });
+      const data = await resp.json();
+      if (!data.ok) throw new Error(data.erro || 'erro no envio');
+      if (!_docsUploadados[docId]) _docsUploadados[docId] = [];
+      _docsUploadados[docId].push({ nome: file.name, rawUrl: data.rawUrl, mediaType: file.type, fileId });
+      const st = document.getElementById('upload-status-' + docId); if (st) st.innerHTML = _fileListHtml(docId);
+      _atualizarBadge(docId);
+    } catch (e) {
+      erros.push(file.name + ' não foi enviado (' + (e && e.message ? e.message : 'falha de conexão') + '). Tente de novo.');
+    }
+  }
+  _status(docId, erros.join('\n'), erros.length > 0);
+  input.value = '';
+}
+async function removerDocArquivo(docId, fi, confirmado) {
+  const files = _docsUploadados[docId] || [];
+  const f = files[fi];
+  if (!f) return;
+  if (!confirmado) { _confirmando[docId] = fi; document.getElementById('upload-status-' + docId).innerHTML = _fileListHtml(docId); return; }
+  delete _confirmando[docId];
+  _docsUploadados[docId].splice(fi, 1);
+  document.getElementById('upload-status-' + docId).innerHTML = _fileListHtml(docId);
+  _atualizarBadge(docId);
+  const slug = D._slug; if (!slug) return;
+  const ext = String(f.rawUrl).split('.').pop().toLowerCase();
+  const fileName = f.fileId + '.' + ext;
+  try {
+    await fetch(PROXY + '/roteiros/doc-upload', {
+      method: 'DELETE', headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ slug, docId: fileName })
+    });
+  } catch (e) {}
+}
+async function removerDocCard(docId, confirmado) {
+  if (!confirmado) { _confirmando[docId] = 'card'; _redrawCard(docId); return; }
+  delete _confirmando[docId];
+  const slug = D._slug;
+  _docsList = _docsList.filter(d => d.docId !== docId);
+  delete _docsUploadados[docId];
+  _redrawDocs();
+  if (!slug) return;
+  const meta = await _metaGet(slug);
+  const deleted = new Set(meta._deletedCards || []);
+  deleted.add(docId);
+  meta._deletedCards = [...deleted];
+  meta._extraCards = (meta._extraCards || []).filter(e => e.docId !== docId);
+  await _metaSave(slug, meta);
+}
+async function adicionarDocCard(titulo) {
+  if (!titulo) { _adicionando = true; _redrawDocs(); return; }
+  _adicionando = false;
+  const slug = D._slug;
+  const novoCard = { docId: 'doc_extra_' + Date.now(), icon: '📄', titulo, meta: 'Adicionado manualmente', badge: '' };
+  _docsList.push(novoCard);
+  _redrawDocs();
+  if (!slug) return;
+  const meta = await _metaGet(slug);
+  meta._extraCards = [...(meta._extraCards || []), novoCard];
+  await _metaSave(slug, meta);
+}
+// compat com os modelos anteriores
+function mostrarDocAnexado(docId) {}
+async function removerDoc(docId) { await removerDocArquivo(docId, 0, true); }
+
+document.addEventListener('click', e => {
+  const b = e.target.closest('[data-act]'); if (!b) return;
+  const doc = b.getAttribute('data-doc'), i = parseInt(b.getAttribute('data-i'), 10);
+  switch (b.getAttribute('data-act')) {
+    case 'upload': triggerUpload(doc); break;
+    case 'rmfile': removerDocArquivo(doc, i); break;
+    case 'rmfile-ok': removerDocArquivo(doc, i, true); break;
+    case 'rmcard': removerDocCard(doc); break;
+    case 'rmcard-ok': removerDocCard(doc, true); break;
+    case 'cancel': delete _confirmando[doc]; _redrawCard(doc); break;
+    case 'add': adicionarDocCard(); break;
+    case 'add-cancel': _adicionando = false; _redrawDocs(); break;
+  }
+});
+document.addEventListener('change', e => {
+  const inp = e.target.closest('.doc-input'); if (!inp) return;
+  const docId = inp.getAttribute('data-doc');
+  const doc = _docsList.find(d => d.docId === docId);
+  handleDocUpload(docId, doc ? txt(doc.titulo) : 'doc', inp);
+});
+document.addEventListener('submit', e => {
+  if (e.target.id !== 'addform') return;
+  e.preventDefault();
+  const v = (document.getElementById('novo-doc').value || '').trim();
+  if (v) adicionarDocCard(v);
+});
+
+/* ── Montagem da página ──────────────────────────────────────────────── */
+function renderRoteiro() {
+  if (typeof ROTEIRO_DATA === 'undefined') {
+    document.body.innerHTML = '<p style="padding:40px 20px;text-align:center;font-family:sans-serif;color:#55524C">Nenhum roteiro carregado.</p>';
+    return;
+  }
+  D = ROTEIRO_DATA || {};
+  const tituloPg = noEmoji(txt(D.titulo || 'Roteiro')) + ' · ' + marcaTexto();
+  document.title = tituloPg;
+  const pt = document.getElementById('page-title'); if (pt) pt.textContent = tituloPg;
+  renderCapa();
+  renderBarra();
+  renderVisao();
+  renderVoos();
+  renderHospedagem();
+  renderServicos();
+  renderDias();
+  if ((D.documentos || []).length || D._slug) {
+    document.getElementById('documentos').hidden = false;
+    renderDocCards(D.documentos || []);
+  }
+  document.getElementById('footer-note').textContent = noEmoji(txt(D.footerNote || D.titulo || ''));
+  updateDayNav();
+}
+if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', renderRoteiro);
+else renderRoteiro();
+</script>
+</body>
+</html>
