@@ -1,0 +1,577 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0,viewport-fit=cover"/>
+<title>Paris sem correria: roteiro de 3, 5 ou 7 dias · Clube do Viajante</title>
+<meta name="description" content="Um roteiro montado por região, pra você andar menos de metrô e ver mais da cidade.">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#0B0D0F">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="Clube do Viajante">
+<meta property="og:title" content="Paris sem correria: roteiro de 3, 5 ou 7 dias · Clube do Viajante">
+<meta property="og:description" content="Um roteiro montado por região, pra você andar menos de metrô e ver mais da cidade.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600;700&display=swap">
+<style>
+/* Modelo de roteiro público · Clube do Viajante.
+   Layout: capa escura com foto escurecida; abertura de cada dia escura; conteúdo em creme,
+   coluna única de leitura pensada primeiro para o celular. */
+:root{
+  --ink:#0B0D0F; --ink2:#14171A;
+  --paper:#F4EFE7; --card:#FBF8F3;
+  --text:#14171A; --muted:#55524C; --line:rgba(20,23,26,.14);
+  --gold:#9A7B36; --gold-soft:rgba(154,123,54,.12);
+  --on-ink:#F4EFE7; --on-ink-muted:rgba(244,239,231,.74); --on-ink-line:rgba(244,239,231,.16);
+  --gold-hi:#C8A45C; --gold-pale:#E3C589;
+  --serif:'Instrument Serif',Georgia,'Times New Roman',serif;
+  --sans:Manrope,system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --paper:#14171A; --card:#1B1F23; --text:#EFEAE1; --muted:#B4AEA4; --line:rgba(244,239,231,.14);
+  --gold:#D2B06B; --gold-soft:rgba(200,164,92,.12); color-scheme:dark}}
+:root[data-theme="dark"]{
+  --paper:#14171A; --card:#1B1F23; --text:#EFEAE1; --muted:#B4AEA4; --line:rgba(244,239,231,.14);
+  --gold:#D2B06B; --gold-soft:rgba(200,164,92,.12); color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;overflow-anchor:none;background:var(--paper);color:var(--text);font-family:var(--sans);font-size:17px;line-height:1.55;font-weight:400;-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--ink2)}
+img{max-width:100%}
+[hidden]{display:none!important}
+.wrap{max-width:720px;margin:0 auto;padding-left:max(18px,env(safe-area-inset-left,0px));padding-right:max(18px,env(safe-area-inset-right,0px))}
+h1,h2,h3{text-wrap:balance;margin:0;font-weight:400}
+p{margin:0;text-wrap:pretty}
+a{color:inherit}
+b,strong{font-weight:600}
+.eyebrow{font-size:12px;letter-spacing:.26em;text-transform:uppercase;font-weight:600}
+.tnum{font-variant-numeric:tabular-nums}
+em.g{font-style:italic;color:var(--gold-hi)}
+:focus-visible{outline:2px solid var(--gold-hi);outline-offset:2px}
+button{font:inherit;color:inherit}
+
+/* ── Capa ── */
+.cover{position:relative;overflow:hidden;background-color:var(--ink);background-size:cover;background-position:center;color:var(--on-ink)}
+.cover::after{content:"";position:absolute;width:640px;height:640px;left:-220px;top:-260px;border-radius:50%;background:radial-gradient(circle,rgba(200,164,92,.18),transparent 62%);pointer-events:none}
+.cover .wrap{position:relative;z-index:1;padding-block:84px 40px;display:flex;flex-direction:column;gap:18px;min-height:min(520px,82vh);justify-content:flex-end}
+.brand{position:absolute;z-index:1;top:22px;left:0;right:0}
+.brand .wrap{min-height:0;padding-block:0;font-family:var(--serif);font-size:22px;color:var(--on-ink);display:block}
+.brand span,.foot-brand span{font-style:italic;color:var(--gold-hi)}
+.cover .eyebrow{color:var(--gold-hi);display:flex;align-items:center;gap:12px}
+.cover .eyebrow::before{content:"";width:40px;height:1px;background:var(--gold-hi);flex:none}
+.cover h1{font-family:var(--serif);font-size:clamp(52px,14vw,100px);line-height:.95;letter-spacing:-.02em}
+.cover .sub{font-size:19px;color:var(--on-ink-muted);max-width:30em}
+
+/* ── Barra de navegação ── */
+.bar{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--ink2);border-bottom:1px solid rgba(200,164,92,.25)}
+.bar .wrap{display:flex;gap:8px;padding-block:9px}
+.trilho{position:relative;flex:1;min-width:0;display:flex;gap:6px;overflow-x:auto;scrollbar-width:none}
+.trilho::-webkit-scrollbar{display:none}
+.chip{flex:none;display:flex;flex-direction:column;align-items:center;justify-content:center;min-width:52px;min-height:46px;padding:5px 9px;border-radius:8px;text-decoration:none;color:var(--on-ink-muted);font-size:11px;letter-spacing:.06em;text-transform:uppercase;border:1px solid transparent}
+.chip b{font-size:17px;color:var(--on-ink);font-weight:600;letter-spacing:0;font-variant-numeric:tabular-nums}
+.chip.sec{font-weight:600;font-size:12px}
+.chip:hover,.chip.on{border-color:rgba(200,164,92,.55);color:var(--gold-pale)}
+.bar .sep{flex:none;width:1px;margin:8px 4px;background:var(--on-ink-line)}
+
+/* ── Seções ── */
+section.blk{padding-block:44px 8px;scroll-margin-top:calc(env(safe-area-inset-top,0px) + 66px)}
+.blk-h{display:flex;flex-direction:column;gap:8px;margin-bottom:22px}
+.blk-h .eyebrow{color:var(--gold)}
+.blk-h h2{font-family:var(--serif);font-size:clamp(34px,8vw,46px);line-height:1.05;letter-spacing:-.01em}
+.blk-h h2 em{font-style:italic;color:var(--gold)}
+
+.overview{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line)}
+.overview > div{background:var(--paper);padding:14px 16px;display:flex;flex-direction:column;gap:4px;min-width:0}
+.overview .lb{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:600}
+.overview .vl{font-weight:500;font-size:16px;overflow-wrap:anywhere}
+.overview > div:last-child:nth-child(odd){grid-column:1/-1}
+.note{margin-top:18px;font-size:15px;color:var(--muted);padding-left:14px;border-left:1px solid var(--gold)}
+
+.tag{display:inline-block;font-size:11px;letter-spacing:.12em;text-transform:uppercase;font-weight:700;padding:3px 8px;border:1px solid currentColor;white-space:nowrap}
+.tag.gold{color:var(--gold);background:var(--gold-soft)}
+
+/* Reservas e serviços */
+.todo{display:flex;flex-direction:column;border-top:1px solid var(--line)}
+.todo .res{color:inherit;text-decoration:none;align-content:center;min-height:56px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 14px;padding:13px 0;border-bottom:1px solid var(--line)}
+.todo .tag{grid-row:1/span 2;grid-column:2;align-self:center}
+.todo b{font-size:17px}
+.todo b svg{width:17px;height:17px;margin-left:5px;vertical-align:-2px;fill:none;stroke:var(--gold);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.todo a:hover b{color:var(--gold)}
+.todo .m{grid-column:1;font-size:15px;color:var(--muted)}
+
+/* ── Dias ── */
+.days-intro{padding-block:44px 0;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:12px}
+.days-intro .blk-h{margin:0}
+.all{font:600 14px/1 var(--sans);color:var(--gold);background:none;border:1px solid var(--gold);min-height:44px;padding:11px 14px;cursor:pointer}
+.day{margin-top:14px;scroll-margin-top:calc(env(safe-area-inset-top,0px) + 64px)}
+.day-h{display:block;width:100%;border:0;text-align:left;font:inherit;cursor:pointer;background:var(--ink);color:var(--on-ink);padding:0}
+.day-h:hover{background:#111418}
+.day-h .wrap{padding-block:24px 22px;display:flex;flex-direction:column;gap:12px}
+.day-h .top{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.day-h .eyebrow{color:var(--gold-hi)}
+.day-h .h2{display:block;font-family:var(--serif);font-size:clamp(32px,8vw,46px);line-height:1.04;letter-spacing:-.01em;text-wrap:balance}
+.day-h .sum{display:block;color:var(--on-ink-muted);font-size:16px;line-height:1.5}
+.day-h .pic{display:block;position:relative;margin:2px 0 4px;border-radius:14px;overflow:hidden;aspect-ratio:16/9;background:var(--ink2)}
+.day-h .pic img{display:block;width:100%;height:100%;object-fit:cover}
+.day-h .pic .cap{position:absolute;left:0;right:0;bottom:0;padding:28px 14px 10px;font-size:12px;letter-spacing:.02em;color:var(--on-ink);background:linear-gradient(180deg,transparent,rgba(11,13,15,.82))}
+.day-h .pic .cr{display:block;font-size:10px;color:var(--on-ink-muted);margin-top:2px}
+@media(min-width:760px){.day-h .pic{aspect-ratio:21/9}}
+.day-h .row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.pill{font-size:13px;font-weight:600;padding:5px 11px;border:1px solid rgba(200,164,92,.45);color:var(--gold-pale)}
+.more{font-size:13px;color:var(--on-ink-muted);margin-left:auto}
+.chev{width:34px;height:34px;flex:none;border:1px solid rgba(200,164,92,.5);border-radius:50%;position:relative}
+.chev::after{content:"";position:absolute;left:50%;top:44%;width:8px;height:8px;border-right:1.5px solid var(--gold-hi);border-bottom:1.5px solid var(--gold-hi);transform:translate(-50%,-50%) rotate(45deg);transition:transform .2s}
+.day.open .chev::after{transform:translate(-50%,-25%) rotate(-135deg)}
+.day-c{padding-bottom:22px;border-bottom:1px solid var(--line)}
+.agenda{list-style:none;margin:0;padding:22px 0 0;display:flex;flex-direction:column}
+.act{display:grid;grid-template-columns:62px minmax(0,1fr);gap:0 16px;padding:16px 0;border-bottom:1px solid var(--line)}
+.act:last-child{border-bottom:0}
+.act .t{font-variant-numeric:tabular-nums;font-weight:700;font-size:16px;line-height:1.35}
+.act .t small{display:block;font-weight:500;font-size:13px;color:var(--muted)}
+.act h3{font-size:17px;font-weight:600;line-height:1.35}
+.act p,.act .d{font-size:16px;color:var(--muted);margin-top:4px}
+.tip{margin-top:10px;font-size:15px;padding:10px 12px;background:var(--gold-soft);border-left:2px solid var(--gold)}
+.tip::before{content:"Dica";display:block;font-size:11px;letter-spacing:.16em;text-transform:uppercase;font-weight:700;color:var(--gold);margin-bottom:2px}
+.nav{margin-top:12px;display:flex;flex-direction:column;gap:8px}
+.nav .dest{display:flex;align-items:center;gap:6px;font-size:13px;color:var(--muted);min-width:0}
+.nav .dest span{overflow-wrap:anywhere}
+.nav svg{width:14px;height:14px;fill:var(--gold);flex:none}
+.nbs{display:flex;flex-wrap:wrap;gap:6px}
+.nb{display:inline-flex;align-items:center;justify-content:center;min-width:44px;min-height:44px;padding:0 13px;font-size:14px;font-weight:600;text-decoration:none;color:var(--text);border:1px solid var(--line);background:var(--card)}
+.nb:hover{border-color:var(--gold);color:var(--gold)}
+.nb.waze{color:var(--gold);border-color:var(--gold)}
+.subgrid{display:grid;grid-template-columns:minmax(0,1fr);gap:28px;margin-top:28px}
+@media (min-width:720px){.subgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.sub-h{font-size:12px;letter-spacing:.2em;text-transform:uppercase;font-weight:700;color:var(--gold);padding-bottom:8px;border-bottom:1px solid var(--gold);margin-bottom:6px}
+.moves{list-style:none;margin:0;padding:0}
+.moves li{font-size:15px;padding:10px 0;border-bottom:1px solid var(--line)}
+.costs{width:100%;border-collapse:collapse;font-size:15px}
+.costs td{padding:8px 0;border-bottom:1px solid var(--line);vertical-align:top}
+.costs td:last-child{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap;padding-left:12px;font-weight:500}
+.costs tr.total td{border-bottom:0;padding-top:12px;font-weight:700;font-size:17px}
+.costs tr.total td:last-child{color:var(--gold)}
+
+/* ── Seletor de duração ── */
+.dur{background:var(--ink2);color:var(--on-ink);border-top:1px solid rgba(200,164,92,.25)}
+.dur .wrap{padding-block:22px 24px;display:flex;flex-direction:column;gap:14px}
+.dur .q{font-size:15px;font-weight:600;color:var(--on-ink)}
+.dur-op{display:grid;grid-template-columns:repeat(auto-fit,minmax(88px,1fr));gap:10px}
+.dur-op button{min-height:76px;padding:8px 6px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;cursor:pointer;background:none;color:var(--on-ink);border:1px solid rgba(200,164,92,.5);border-radius:12px;font-size:14px;font-weight:600}
+.dur-op button b{font-family:var(--serif);font-weight:400;font-size:42px;line-height:.9}
+.dur-op button:hover{border-color:var(--gold-hi);color:var(--gold-pale)}
+.dur-op button[aria-pressed="true"]{background:var(--gold-hi);border-color:var(--gold-hi);color:var(--ink)}
+.dur-tx{display:flex;flex-direction:column;gap:6px;font-size:16px;color:var(--on-ink-muted)}
+.dur-tx b{color:var(--gold-pale)}
+.mini{flex:none;display:flex;align-items:stretch;border:1px solid rgba(200,164,92,.5);border-radius:10px;overflow:hidden}
+.mini button{min-width:44px;min-height:46px;padding:4px 6px;display:flex;flex-direction:column;align-items:center;justify-content:center;background:none;border:0;cursor:pointer;color:var(--on-ink-muted);font-size:11px;line-height:1.35}
+.mini button + button{border-left:1px solid rgba(200,164,92,.35)}
+.mini button b{font-size:17px;color:var(--on-ink)}
+.mini button[aria-pressed="true"],.mini button[aria-pressed="true"] b{background:var(--gold-hi);color:var(--ink)}
+.mini button:focus-visible{outline-offset:-3px}
+
+/* ── Avisos e blocos finais ── */
+.aviso{margin-top:28px;padding:16px 18px;border:1px solid var(--gold);background:var(--gold-soft);font-size:16px}
+.aviso h3{font-size:17px;font-weight:600;margin-bottom:4px}
+.blk .corpo{font-size:17px;color:var(--muted)}
+.cta{margin-top:52px;background:var(--ink2);color:var(--on-ink);border-block:1px solid rgba(200,164,92,.25)}
+.cta .wrap{padding-block:44px;display:flex;flex-direction:column;align-items:flex-start;gap:16px}
+.cta h2{font-family:var(--serif);font-size:clamp(34px,8vw,46px);line-height:1.05;letter-spacing:-.01em}
+.cta p{color:var(--on-ink-muted)}
+.cta-b{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:12px 24px;background:var(--gold-hi);color:var(--ink);font-weight:700;text-decoration:none;border-radius:12px}
+.cta-b:hover{background:var(--gold-pale)}
+.costs tr.total td:last-child{white-space:normal}
+@media (max-width:480px){.nbs{gap:4px}.nb{padding:0 8px}}
+
+/* Rodapé */
+footer{background:var(--ink);color:var(--on-ink-muted);margin-top:56px}
+main:has(.cta:not([hidden])) + footer{margin-top:0}
+
+footer .wrap{padding-block:40px;display:flex;flex-direction:column;gap:10px;font-size:14px}
+.foot-brand{font-family:var(--serif);font-size:30px;color:var(--on-ink)}
+.creditos{font-size:12px;margin-top:10px}
+.creditos ul{list-style:none;margin:4px 0 0;padding:0}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.chev::after{transition:none}}
+</style>
+</head>
+<body>
+<header class="cover" id="topo">
+  <div class="brand"><div class="wrap" id="brand"></div></div>
+  <div class="wrap" id="cover"></div>
+</header>
+<section class="dur" id="duracao" aria-labelledby="dur-q" hidden><div class="wrap">
+  <h2 class="q" id="dur-q">Quantos dias você vai ficar?</h2>
+  <div class="dur-op" id="dur-op" role="group" aria-labelledby="dur-q"></div>
+  <div class="dur-tx" id="dur-tx" aria-live="polite"></div>
+</div></section>
+<nav class="bar" aria-label="Navegação do roteiro"><div class="wrap">
+  <div class="mini" id="mini" role="group" aria-label="Duração do roteiro" hidden></div>
+  <div class="trilho" id="bar"></div>
+</div></nav>
+<main>
+  <section class="blk" id="visao-geral"><div class="wrap">
+    <div class="blk-h"><span class="eyebrow">Visão geral</span><h2>Antes de <em>ir</em></h2></div>
+    <div class="overview" id="overview-grid"></div>
+    <p class="note" id="obs-text" hidden></p>
+  </div></section>
+  <section class="blk" id="servicos" hidden><div class="wrap">
+    <div class="blk-h"><span class="eyebrow">Reservas</span><h2>O que reservar <em>antes</em></h2></div>
+    <div class="todo" id="servicos-grid"></div>
+  </div></section>
+  <div id="roteiro" hidden>
+    <div class="wrap days-intro"><div class="blk-h"><span class="eyebrow">Dia a dia</span><h2>O <em>roteiro</em></h2></div>
+      <button type="button" class="all" id="toggle-all">Abrir todos os dias</button></div>
+    <div id="timeline"></div>
+    <div class="wrap"><p class="aviso" id="dica-tres" hidden></p></div>
+  </div>
+  <section class="blk" id="milhas" hidden><div class="wrap">
+    <div class="blk-h"><span class="eyebrow">Milhas</span><h2 id="milhas-t"></h2></div>
+    <p class="corpo" id="milhas-x"></p>
+  </div></section>
+  <section class="cta" id="cta" hidden><div class="wrap">
+    <h2 id="cta-t"></h2><p id="cta-x"></p>
+    <a class="cta-b" id="cta-b" target="_blank" rel="noopener"></a>
+  </div></section>
+</main>
+<footer><div class="wrap"><span class="foot-brand" id="footer-brand"></span><span id="footer-note"></span><div class="creditos" id="creditos" hidden></div></div></footer>
+<noscript><p style="padding:40px 20px;text-align:center">Ative o JavaScript do navegador pra ver o roteiro.</p></noscript>
+
+<script>
+const ROTEIRO_DATA = {"titulo":"Paris sem correria","subtitulo":"Um roteiro montado por região, pra você andar menos de metrô e ver mais da cidade.","eyebrow":"Roteiro pronto","marcaHTML":"Clube do \u003cspan>Viajante\u003c/span>","marcaTexto":"Clube do Viajante","heroArquivo":"hero.jpg","heroCredito":"Yann Caradec, CC BY-SA 2.0","versoes":[{"dias":3,"label":"3 dias","texto":"O essencial: os grandes museus, a Torre Eiffel e o centro histórico.","ingressos":"A partir de € 110"},{"dias":5,"label":"5 dias","texto":"O essencial e mais dois bairros pra andar com calma: Montmartre e Marais.","ingressos":"A partir de € 110"},{"dias":7,"label":"7 dias","texto":"Tudo isso e dois bate-voltas de trem: Versalhes e os jardins do Monet.","ingressos":"A partir de € 135, mais o bate-volta do dia 7"}],"visaoGeral":[{"label":"Louvre","value":"Fecha na terça"},{"label":"Orsay e Versalhes","value":"Fecham na segunda"},{"label":"Metrô, trem e RER","value":"€ 2,60 por viagem"},{"label":"Aeroporto até a cidade","value":"€ 14,90 por trecho"}],"obs":"Os dias podem trocar de ordem. Só cuida pra o dia 1 cair entre quarta e domingo, porque o Louvre fecha na terça e o Orsay na segunda. Se for ficar 7 dias seguidos, começa na sexta, no sábado ou no domingo, senão Versalhes ou o Carnavalet caem na segunda, quando fecham. Preços em euros, por adulto de fora da Europa, consultados em dezembro de 2026. Confira no site oficial antes de comprar.","servicos":[{"nome":"Louvre","badge":"Reservar antes","meta":"€ 32, com hora marcada. Menor de 18 anos não paga.","url":"https://ticket.louvre.fr","dias":1},{"nome":"Museu d'Orsay","badge":"Reservar antes","meta":"€ 16 pela internet. Na quinta fica aberto até 21h45.","url":"https://www.musee-orsay.fr","dias":1},{"nome":"Torre Eiffel","badge":"Reservar antes","meta":"De elevador: € 24,10 até o 2º andar ou € 37,70 até o topo.","url":"https://ticket.toureiffel.paris","dias":2},{"nome":"Sainte-Chapelle","badge":"Reservar antes","meta":"€ 22, com hora marcada.","url":"https://www.sainte-chapelle.fr","dias":3},{"nome":"Notre-Dame","badge":"Reserva opcional","meta":"A entrada é de graça. O horário pra pegar menos fila abre 2 a 3 dias antes.","url":"https://resa.notredamedeparis.fr","dias":3},{"nome":"Arco do Triunfo","badge":"Comprar antes","meta":"€ 16 de outubro a março e € 22 de abril a setembro.","url":"https://www.paris-arc-de-triomphe.fr","dias":2},{"nome":"Palácio de Versalhes","badge":"Reservar antes","meta":"Passaporte de € 25 de novembro a março e € 35 de abril a outubro.","url":"https://www.chateauversailles.fr","dias":6},{"nome":"Casa e jardins do Monet","badge":"Só na temporada","meta":"Em 2026 abriu de 1º de abril a 1º de novembro, a € 13. Confira as datas do seu ano.","url":"https://claudemonetgiverny.fr","dias":7}],"dias":[{"num":1,"titulo":"Louvre, Tulherias e Orsay","energia":"Intenso","resumo":"Os dois museus mais procurados de Paris ficam a uma caminhada um do outro, com um jardim no meio. Por isso eles entram no mesmo dia, sem metrô entre um e outro.","imagem":{"arquivo":"dia1.jpg","legenda":"A pirâmide do Louvre","credito":"Benh Lieu Song, CC BY-SA 3.0","creditoUrl":"https://commons.wikimedia.org/wiki/File:Louvre_Museum_Wikimedia_Commons.jpg","url":"fotos/dia1.jpg"},"atividades":[{"horario":"09:00–12:30","nome":"Museu do Louvre","descricao":"Chega na abertura e escolhe antes o que quer ver, porque não dá pra ver tudo numa manhã. A Mona Lisa, a Vênus de Milo e a Vitória de Samotrácia já fazem um bom caminho.","dica":"Vai direto na Mona Lisa assim que abrir e deixa o resto pra depois, porque a sala dela é a que mais enche.","consulta":"Musée du Louvre, Paris"},{"horario":"12:30–14:00","nome":"Almoço perto do Palais-Royal","descricao":"Do lado do Louvre, com restaurantes nas ruas em volta. O jardim de dentro é um bom lugar pra sentar um pouco.","consulta":"Jardin du Palais-Royal, Paris"},{"horario":"14:00–15:00","nome":"Jardim das Tulherias","descricao":"É o jardim que liga o Louvre à Praça da Concórdia. Dali, atravessa o Sena pela passarela Léopold-Sédar-Senghor e já sai no Orsay.","consulta":"Jardin des Tuileries, Paris"},{"horario":"15:00–17:30","nome":"Museu d'Orsay","descricao":"Uma estação de trem que virou museu, com Monet, Renoir, Degas e Van Gogh. No último andar tem o relógio enorme com vista pra cidade.","dica":"Se cair numa quinta, dá pra inverter e ir com calma, porque ele fica aberto até 21h45.","consulta":"Musée d'Orsay, Paris"},{"horario":"18:00–19:30","nome":"Beira do Sena","descricao":"Fecha o dia andando pela margem do rio, sem horário pra cumprir.","consulta":""}],"deslocamentos":["Louvre → Tulherias: a pé, uns 5 minutos","Tulherias → Orsay: a pé, uns 10 minutos, pela passarela"],"custos":[{"label":"Louvre","valor":"€ 32"},{"label":"Orsay, pela internet","valor":"€ 16"}],"custoTotal":"€ 48"},{"num":2,"titulo":"Torre Eiffel e Arco do Triunfo","energia":"Moderado","resumo":"O dia começa na vista mais famosa da torre e termina no alto do Arco, vendo a própria torre acender.","imagem":{"arquivo":"dia2.jpg","legenda":"A Ponte Alexandre III, sobre o Sena","credito":"Jebulon, CC0","creditoUrl":"https://commons.wikimedia.org/wiki/File:Pont_Alexandre_III_depuis_pont_de_la_Concorde_Paris.jpg","url":"fotos/dia2.jpg"},"atividades":[{"horario":"09:00–09:45","nome":"Trocadéro","descricao":"É daqui a foto clássica da Torre Eiffel. De manhã cedo tem bem menos gente.","consulta":"Place du Trocadéro, Paris"},{"horario":"10:00–12:30","nome":"Torre Eiffel","descricao":"Desce do Trocadéro, atravessa a ponte e já está nela. Do 2º andar você reconhece melhor os prédios, e no topo a cidade fica bem lá embaixo.","dica":"Se o topo estiver esgotado, o ingresso do 2º andar já vale a subida e é mais barato.","consulta":"Tour Eiffel, Paris"},{"horario":"12:30–14:00","nome":"Almoço na Rue Cler","descricao":"Rua de comércio de bairro, com queijaria, padaria e café. Dá até pra comprar e fazer piquenique no Campo de Marte.","consulta":"Rue Cler, Paris"},{"horario":"14:30–16:00","nome":"Inválidos e Ponte Alexandre III","descricao":"O domo dourado é onde fica o túmulo do Napoleão. Seguindo reto você chega na ponte mais enfeitada de Paris.","consulta":"Hôtel des Invalides, Paris"},{"horario":"16:30–18:00","nome":"Champs-Élysées","descricao":"Sobe a avenida andando em direção ao Arco.","consulta":"Rond-Point des Champs-Élysées, Paris"},{"horario":"18:00–19:30","nome":"Arco do Triunfo","descricao":"Sobe até o terraço no fim da tarde. São 12 avenidas saindo dali, e a Torre Eiffel fica bem na sua frente.","dica":"A torre pisca por 5 minutos a cada hora cheia, depois que escurece. Confere a hora do pôr do sol e tenta estar lá em cima.","consulta":"Arc de Triomphe, Paris"}],"deslocamentos":["Trocadéro → Torre Eiffel: a pé, uns 10 minutos","Torre Eiffel → Inválidos: a pé, uns 20 minutos","Ponte Alexandre III → Arco do Triunfo: a pé pela Champs-Élysées, uns 30 minutos"],"custos":[{"label":"Torre Eiffel, 2º andar de elevador","valor":"€ 24,10"},{"label":"Arco do Triunfo","valor":"€ 16 a € 22"}],"custoTotal":"A partir de € 40"},{"num":3,"titulo":"Notre-Dame e a margem esquerda","energia":"Moderado","resumo":"Paris começou nessa ilha. De manhã a gente fica nela e à tarde atravessa a ponte pra andar pelo Quartier Latin.","imagem":{"arquivo":"dia3.jpg","legenda":"A catedral de Notre-Dame","credito":"Ali Sabbagh, CC0","creditoUrl":"https://commons.wikimedia.org/wiki/File:Notre-Dame_de_Paris,_4_October_2017.jpg","url":"fotos/dia3.jpg"},"atividades":[{"horario":"09:00–10:15","nome":"Sainte-Chapelle","descricao":"Uma capela pequena com as paredes quase inteiras de vitral. Num dia de sol é a visita que mais surpreende.","dica":"Tem revista de segurança na entrada, então chega uns 20 a 30 minutos antes do seu horário.","consulta":"Sainte-Chapelle, Paris"},{"horario":"10:30–12:00","nome":"Notre-Dame","descricao":"Reabriu em dezembro de 2024, depois do incêndio, e está toda clara por dentro. A entrada é de graça.","dica":"Ninguém vende ingresso pra entrar na catedral. Se um site cobrar por isso, não é o oficial.","consulta":"Cathédrale Notre-Dame, Paris"},{"horario":"12:00–13:30","nome":"Almoço na Île Saint-Louis","descricao":"É a ilha do lado, bem mais calma. Aproveita pra tomar o sorvete da Berthillon, que é daqui.","consulta":"Rue Saint-Louis en l'Île, Paris"},{"horario":"14:00–15:30","nome":"Quartier Latin","descricao":"Atravessa pra margem esquerda, passa na livraria Shakespeare and Company e sobe até o Panteão.","consulta":"Shakespeare and Company, Paris"},{"horario":"15:30–17:00","nome":"Jardim de Luxemburgo","descricao":"Pega uma das cadeiras verdes em volta do lago e descansa, que nem os parisienses fazem.","consulta":"Jardin du Luxembourg, Paris"},{"horario":"17:30–20:00","nome":"Saint-Germain-des-Prés","descricao":"Bairro dos cafés antigos, bom pra terminar o dia e jantar.","consulta":"Église Saint-Germain-des-Prés, Paris"}],"deslocamentos":["Sainte-Chapelle → Notre-Dame: a pé, uns 5 minutos","Île Saint-Louis → Quartier Latin: a pé, uns 10 minutos","Luxemburgo → Saint-Germain: a pé, uns 10 minutos"],"custos":[{"label":"Sainte-Chapelle","valor":"€ 22"},{"label":"Notre-Dame","valor":"De graça"},{"label":"Torres de Notre-Dame, se quiser subir","valor":"€ 16"}],"custoTotal":"A partir de € 22"},{"num":4,"titulo":"Montmartre e Ópera","energia":"Moderado","resumo":"Montmartre fica no alto de um morro. Por isso ganha um dia separado: a gente sobe cedo e depois só desce.","imagem":{"arquivo":"dia4.jpg","legenda":"Montmartre e a Sacré-Cœur, vistos de Notre-Dame","credito":"Navin75, CC BY-SA 2.0","creditoUrl":"https://commons.wikimedia.org/wiki/File:View_from_Notre-Dame_de_Paris,_24_June_2014_004.jpg","url":"fotos/dia4.jpg"},"atividades":[{"horario":"08:30–10:00","nome":"Sacré-Cœur","descricao":"Abre às 6h30 e a entrada é de graça. A vista da escadaria já paga a subida.","dica":"Dá pra subir de funicular com um bilhete de metrô. Se quiser subir no domo, são uns 280 degraus, sem elevador.","consulta":"Basilique du Sacré-Cœur, Paris"},{"horario":"10:00–12:00","nome":"Place du Tertre e ruas de Montmartre","descricao":"A praça dos pintores, a Rue de l'Abreuvoir e o vinhedo do bairro. Sai da rua principal que melhora muito.","consulta":"Place du Tertre, Paris"},{"horario":"12:00–13:30","nome":"Almoço na Rue des Abbesses","descricao":"Tem mais restaurante de bairro do que lá em cima, perto da basílica.","consulta":"Rue des Abbesses, Paris"},{"horario":"13:30–14:00","nome":"Moulin Rouge","descricao":"Fica no pé do morro. Uma parada pra foto resolve.","consulta":"Moulin Rouge, Paris"},{"horario":"14:30–16:00","nome":"Galeries Lafayette Haussmann","descricao":"Entra pra ver a cúpula de vitral e sobe no terraço, que é de graça e tem uma vista linda dos telhados.","consulta":"Galeries Lafayette Haussmann, Paris"},{"horario":"16:00–17:30","nome":"Ópera Garnier","descricao":"Fica logo atrás. Dá pra visitar por dentro quando não tem ensaio, então confere o dia no site.","consulta":"Palais Garnier, Paris"}],"deslocamentos":["Sacré-Cœur → Abbesses → Moulin Rouge: a pé, só descida","Moulin Rouge → Galeries Lafayette: a pé, uns 20 minutos"],"custos":[{"label":"Sacré-Cœur","valor":"De graça"},{"label":"Terraço da Galeries Lafayette","valor":"De graça"}],"custoTotal":"Sem ingresso obrigatório"},{"num":5,"titulo":"Marais sem pressa","energia":"Leve","resumo":"Depois de quatro dias andando bastante, esse é pra ir devagar: um bairro só, com museu de graça e comida boa.","imagem":{"arquivo":"dia5.jpg","legenda":"A Place des Vosges vista de cima","credito":"Des Racines et des Ailes, CC BY 3.0","creditoUrl":"https://commons.wikimedia.org/wiki/File:Place_des_Vosges_vue_a%C3%A9rienne.png","url":"fotos/dia5.jpg"},"atividades":[{"horario":"10:00–11:00","nome":"Place des Vosges","descricao":"A praça planejada mais antiga de Paris, toda igual nos quatro lados. O Victor Hugo morou num desses prédios.","consulta":"Place des Vosges, Paris"},{"horario":"11:00–12:30","nome":"Museu Carnavalet","descricao":"Conta a história de Paris dentro de dois palacetes. O acervo permanente é de graça.","dica":"Fecha na segunda.","consulta":"Musée Carnavalet, Paris"},{"horario":"12:30–14:00","nome":"Almoço na Rue des Rosiers","descricao":"É a rua do antigo bairro judeu, conhecida pelo falafel. A fila anda rápido.","consulta":"Rue des Rosiers, Paris"},{"horario":"14:00–16:00","nome":"Lojas e ruas do Marais","descricao":"Rue des Francs-Bourgeois e as travessas. No domingo, quando muita loja da cidade fecha, aqui costuma ter coisa aberta.","consulta":"Rue des Francs-Bourgeois, Paris"},{"horario":"16:00–17:00","nome":"Hôtel de Ville","descricao":"A prefeitura de Paris, a uns minutos do Sena.","consulta":"Place de l'Hôtel de Ville, Paris"},{"horario":"19:00–20:30","nome":"Passeio de barco no Sena","descricao":"Guarda pra noite, com os monumentos iluminados. O preço muda conforme a empresa.","consulta":""}],"deslocamentos":["Tudo a pé dentro do bairro","Hôtel de Ville → barco: depende de onde sai a empresa que você escolher"],"custos":[{"label":"Carnavalet, acervo permanente","valor":"De graça"},{"label":"Barco no Sena","valor":"Opcional"}],"custoTotal":"Sem ingresso obrigatório"},{"num":6,"titulo":"Bate-volta em Versalhes","energia":"Intenso","resumo":"Um dia inteiro fora de Paris, porque só o palácio leva a manhã e os jardins são enormes.","imagem":{"arquivo":"dia6.jpg","legenda":"O Palácio de Versalhes visto do alto","credito":"ToucanWings, CC BY-SA 3.0","creditoUrl":"https://commons.wikimedia.org/wiki/File:Versailles_Palace_(FRA)_%E2%80%93_Equestrian_Olympic_Venue.jpg","url":"fotos/dia6.jpg"},"atividades":[{"horario":"08:15–09:15","nome":"Trem para Versalhes","descricao":"Pega o RER C até a estação Versailles Château Rive Gauche. Dali são uns 10 minutos andando até o portão.","consulta":"Gare de Versailles Château Rive Gauche, Versailles"},{"horario":"09:30–12:30","nome":"Palácio de Versalhes","descricao":"Reserva o primeiro horário. A Galeria dos Espelhos é o ponto alto e enche conforme a manhã passa.","dica":"Fecha na segunda. E na terça costuma encher mais, porque é quando o Louvre está fechado.","consulta":"Château de Versailles, Versailles"},{"horario":"12:30–13:30","nome":"Almoço nos jardins","descricao":"Tem lugar pra comer dentro do parque, ou leva um lanche de Paris.","consulta":""},{"horario":"13:30–15:00","nome":"Jardins de Versalhes","descricao":"Desce até o Grande Canal. Dá pra alugar bicicleta ou barco a remo.","consulta":"Jardins de Versailles, Versailles"},{"horario":"15:00–16:30","nome":"Trianon e a aldeia da Maria Antonieta","descricao":"Muita gente vai embora sem ver. É a parte mais tranquila, e o ingresso Passaporte já inclui.","consulta":"Petit Trianon, Versailles"},{"horario":"17:00–18:00","nome":"Volta para Paris","descricao":"Mesmo trem, no sentido contrário.","consulta":""}],"deslocamentos":["Paris → Versalhes: RER C, uns 40 minutos, € 2,60 por trecho"],"custos":[{"label":"Passaporte Versalhes","valor":"€ 25 a € 35"},{"label":"Trem, ida e volta","valor":"€ 5,20"}],"custoTotal":"A partir de € 30"},{"num":7,"titulo":"Giverny, os jardins do Monet","energia":"Leve","resumo":"Pra fechar, a casa onde o Monet pintou as ninfeias. Fora da temporada dela, troca por um dia mais calmo em Paris.","imagem":{"arquivo":"dia7.jpg","legenda":"O lago das ninfeias, em Giverny","credito":"Pierre-Étienne Nataf, CC BY-SA 3.0","creditoUrl":"https://commons.wikimedia.org/wiki/File:Giverny_nympheas.jpg","url":"fotos/dia7.jpg"},"atividades":[{"horario":"09:00–10:15","nome":"Trem para Vernon-Giverny","descricao":"Sai da estação Saint-Lazare e leva uns 50 minutos. Na chegada tem um ônibus que vai até o vilarejo.","consulta":"Gare de Vernon-Giverny, Vernon"},{"horario":"10:30–13:00","nome":"Casa e jardins de Claude Monet","descricao":"O jardim de flores, a ponte japonesa e o lago que ele pintou por quase 30 anos.","dica":"Compra com hora marcada, principalmente em maio e junho, quando é mais florido.","consulta":"Maison et jardins de Claude Monet, Giverny"},{"horario":"13:00–14:30","nome":"Almoço em Giverny","descricao":"O vilarejo é pequeno e dá pra fazer tudo a pé.","consulta":"Rue Claude Monet, Giverny"},{"horario":"15:00–16:30","nome":"Volta para Paris","descricao":"Confere o horário do ônibus antes de sentar pra almoçar, pra não perder o trem.","consulta":""},{"horario":"17:00–19:00","nome":"Última volta em Paris","descricao":"Repete o lugar que você mais gostou. É o melhor jeito de se despedir.","consulta":""}],"deslocamentos":["Paris Saint-Lazare → Vernon-Giverny: trem, uns 50 minutos","Vernon → Giverny: ônibus, € 5 por trecho"],"custos":[{"label":"Casa do Monet (preço de 2026)","valor":"€ 13"},{"label":"Trem, ida e volta","valor":"A partir de € 20"},{"label":"Ônibus, ida e volta","valor":"€ 10"}],"custoTotal":"A partir de € 43"}],"planoB":{"dia":7,"titulo":"Se for entre novembro e março","texto":"A casa do Monet fecha no inverno. Nesse caso, vai ver as ninfeias no Museu da Orangerie, nas Tulherias (fecha na terça), e passa a tarde nas galerias cobertas perto dos Grands Boulevards, como a Passage des Panoramas e a Galerie Vivienne."},"dicaTres":"Tem só 3 dias e não abre mão de Montmartre? Vai no fim da tarde do dia 3, no lugar de Saint-Germain.","milhas":{"titulo":"Chegar em Paris com milhas","texto":"No mapa de emissões do Clube do Viajante, a ida e volta de Air France apareceu na faixa de 150 mil milhas Smiles saindo de Fortaleza, e de 200 mil saindo de São Paulo ou do Rio. A gente viu esses valores em dezembro de 2026, e eles mudam toda semana."},"cta":{"titulo":"Quer um roteiro com as suas datas?","texto":"Esse aqui serve pra qualquer pessoa. No Clube do Viajante tem um gerador que pergunta suas datas, com quem você vai e o que gosta de fazer, e monta o seu.","botao":"Conhecer o Clube do Viajante","url":"https://clubedoviajante.com.br"},"footerNote":"Horários e preços consultados em dezembro de 2026. Confira nos sites oficiais antes de comprar.","heroCreditoUrl":"https://commons.wikimedia.org/wiki/File:La_Tour_Eiffel_vue_de_la_Tour_Saint-Jacques,_Paris_ao%C3%BBt_2014_(2).jpg","heroImage":"fotos/hero.jpg"};
+</script>
+<script>
+/* ════════════════════════════════════════════════════════════════════
+   Renderização do roteiro público. Lê ROTEIRO_DATA, injetado pelo
+   montar.py. Página estática: não grava nem consulta nada em servidor.
+   ════════════════════════════════════════════════════════════════════ */
+const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const txt = s => String(s == null ? '' : s).replace(/<[^>]*>/g, ' ').replace(/\s+/g, ' ').trim();     // texto puro
+const noEmoji = s => String(s == null ? '' : s).replace(/[\p{Extended_Pictographic}\u{1F1E6}-\u{1F1FF}️‍⃣]/gu, '').replace(/[ \t]{2,}/g, ' ').trim();
+const rich = s => noEmoji(s);                                                                         // HTML confiável do gerador
+const pad2 = n => String(n).padStart(2, '0');
+
+let D = {};
+let versao = 0;      // duração escolhida, em dias
+const cidadePadrao = () => D.cidade || 'Paris';
+// Últimas duas palavras do título em itálico dourado (assinatura visual)
+function titleHtml(t) {
+  const s = noEmoji(txt(t));
+  const w = s.split(' ');
+  if (w.length < 3) return esc(s);
+  return esc(w.slice(0,-2).join(' ')) + ' <em class="g">' + esc(w.slice(-2).join(' ')) + '</em>';
+}
+function marcaHTML() { return D.marcaHTML || 'Clube do <span>Viajante</span>'; }
+function marcaTexto() { return D.marcaTexto || 'Clube do Viajante'; }
+
+/* ── Rotas: Google Maps e Waze ───────────────────────────────────────── */
+// Ordem de preferência: lat/lng da atividade, campo "consulta" (texto da
+// busca, ou "" para não gerar rota) e, por último, nome + cidade.
+const FIM = '(?![\\p{L}\\p{N}])';
+const SEM_DESTINO = new RegExp('^(voo|descanso|almoço com|show|parada|café da manhã|segurança|caminhada|check-in \\+|check-in gol|desembarque gru|hotel|transfer|livre|tempo livre|custos|dicas|observações|checklist|encerramento)' + FIM, 'iu');
+const GENERICO = new RegExp('^(check-in|almoço|jantar|desembarque|trem|rer|malas|sala vip|táxi|transfer|chegada|saída)' + FIM, 'iu');
+const VAGO = new RegExp('(^(check-in|hotel|(gru )?t\\d\\w*)' + FIM + ')|^casa$|lounge|sala vip|a definir', 'iu');
+function lugar(nome) {
+  let n = noEmoji(txt(nome)).replace(/\(.*?\)/g, '').replace(/\|.*$/, '').replace(/Loc\..*$/i, '').trim();
+  if (!n || SEM_DESTINO.test(n)) return '';
+  if (n.includes('·')) {
+    const [a, b] = n.split('·').map(x => x.trim());
+    n = GENERICO.test(a) ? b : a;
+  }
+  if (n.includes('→')) {
+    const parts = n.split('→').map(x => x.trim());
+    const fim = parts[parts.length - 1];
+    if (/^[a-zà-ú]/.test(fim)) {
+      if (/^(táxi|voo|trem|transfer)/i.test(parts[0])) return '';
+      n = parts[0];
+    } else n = fim;
+  }
+  n = n.split('+')[0].trim();
+  if (!n || /^[a-zà-ú]/.test(n) || VAGO.test(n)) return '';
+  return n;
+}
+function buscaAtividade(a) {
+  if (typeof a.consulta === 'string') return a.consulta.trim();
+  const l = lugar(a.nome), c = cidadePadrao();
+  return !l || /aeroporto/i.test(l) || l.includes(c) ? l : l + ', ' + c;
+}
+const temCoord = a => a && a.lat !== undefined && a.lat !== '' && a.lng !== undefined && a.lng !== '' && !isNaN(parseFloat(a.lat)) && !isNaN(parseFloat(a.lng));
+const PIN = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C8.1 2 5 5.1 5 9c0 5.3 7 13 7 13s7-7.7 7-13c0-3.9-3.1-7-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>';
+// dest/orig: { q: texto da busca, ll: "lat,lng" opcional, rotulo }
+function navHtml(dest, orig) {
+  if (!dest || !(dest.q || dest.ll)) return '';
+  const alvo = encodeURIComponent(dest.ll || dest.q);
+  const daOrigem = orig && (orig.ll || orig.q) ? '&origin=' + encodeURIComponent(orig.ll || orig.q) : '';
+  const dir = 'https://www.google.com/maps/dir/?api=1' + daOrigem + '&destination=' + alvo;
+  const waze = dest.ll ? 'https://waze.com/ul?ll=' + encodeURIComponent(dest.ll) + '&navigate=yes' + (orig && orig.ll ? '&from=' + encodeURIComponent(orig.ll) : '')
+                       : 'https://waze.com/ul?q=' + alvo + '&navigate=yes';
+  const L = (href, t, cls) => '<a class="nb' + (cls ? ' ' + cls : '') + '" href="' + esc(href) + '" target="_blank" rel="noopener">' + t + '</a>';
+  const rot = (orig && orig.rotulo ? esc(orig.rotulo) + ' → ' : '') + esc(dest.rotulo || dest.q);
+  return '<div class="nav"><span class="dest">' + PIN + '<span>' + rot + '</span></span><div class="nbs">' +
+    L(dir + '&travelmode=walking', 'A pé') + L(dir + '&travelmode=driving', 'Carro') + L(dir + '&travelmode=transit', 'Transporte') + L(waze, 'Waze', 'waze') + '</div></div>';
+}
+
+/* ── Capa ────────────────────────────────────────────────────────────── */
+function renderCapa() {
+  document.getElementById('brand').innerHTML = marcaHTML();
+  document.getElementById('footer-brand').innerHTML = marcaHTML();
+  if (D.heroImage) {
+    const url = String(D.heroImage).replace(/["\\\n\r]/g, '');
+    document.getElementById('topo').style.backgroundImage =
+      'linear-gradient(180deg,rgba(11,13,15,.55) 0%,rgba(11,13,15,.62) 40%,rgba(11,13,15,.94) 100%),url("' + url + '")';
+  }
+  const titulo = noEmoji(txt(D.titulo || 'Roteiro'));
+  const partes = titulo.split(' & ');
+  const h1 = partes.length > 1 ? esc(partes[0]) + ' <em class="g">&amp; ' + esc(partes.slice(1).join(' & ')) + '</em>' : titleHtml(titulo);
+  document.getElementById('cover').innerHTML =
+    '<span class="eyebrow">' + esc(noEmoji(txt(D.eyebrow || marcaTexto()))) + '</span>' +
+    '<h1>' + h1 + '</h1>' +
+    (D.subtitulo ? '<p class="sub">' + esc(noEmoji(txt(D.subtitulo))) + '</p>' : '');
+}
+
+/* ── Barra de navegação (seções + dias) ──────────────────────────────── */
+function renderBarra() {
+  const sec = [['#visao-geral','Geral']];
+  if ((D.servicos || []).length) sec.push(['#servicos','Reservas']);
+  let h = sec.map(([href, l]) => '<a class="chip sec" href="' + href + '">' + l + '</a>').join('');
+  if ((D.dias || []).length) {
+    h += '<span class="sep" aria-hidden="true"></span>' + D.dias.map(d =>
+      '<a class="chip" data-dia="' + esc(d.num) + '" href="#day-' + esc(d.num) + '">Dia<b>' + esc(d.num) + '</b></a>').join('');
+  }
+  document.getElementById('bar').innerHTML = h;
+}
+
+/* ── Visão geral ─────────────────────────────────────────────────────── */
+function renderVisao() {
+  document.getElementById('overview-grid').innerHTML = (D.visaoGeral || []).map(c =>
+    '<div class="' + esc(c.variant || '') + '"><span class="lb">' + rich(c.label) + '</span><span class="vl">' + rich(c.value) + '</span></div>').join('');
+  if ((D.visaoGeral || []).length === 0) document.getElementById('overview-grid').hidden = true;
+  const obs = document.getElementById('obs-text');
+  if (D.obs) { obs.innerHTML = rich(D.obs); obs.hidden = false; }
+  if (!(D.visaoGeral || []).length && !D.obs) document.getElementById('visao-geral').hidden = true;
+}
+
+/* ── O que reservar antes ────────────────────────────────────────────── */
+const EXT = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>';
+function buildServCard(s) {
+  const b = noEmoji(txt(s.badge));
+  const url = /^https?:\/\//i.test(s.url || '') ? s.url : '';
+  const corpo = '<b>' + rich(s.nome || '') + (url ? EXT : '') + '</b>' + (b ? '<span class="tag gold">' + esc(b) + '</span>' : '') +
+    (s.meta ? '<span class="m">' + rich(s.meta) + '</span>' : '');
+  const at = ' class="res" data-dia="' + esc(s.dias || 1) + '"';
+  return url ? '<a' + at + ' href="' + esc(url) + '" target="_blank" rel="noopener">' + corpo + '</a>' : '<div' + at + '>' + corpo + '</div>';
+}
+function renderServicos() {
+  if (!(D.servicos || []).length) return;
+  document.getElementById('servicos-grid').innerHTML = D.servicos.map(buildServCard).join('');
+  document.getElementById('servicos').hidden = false;
+}
+
+/* ── Dia a dia ───────────────────────────────────────────────────────── */
+// Foto do dia (opcional): d.imagem = { url, legenda, credito }; url https ou data URI
+function picHtml(d) {
+  const o = d.imagem;
+  if (!o) return '';
+  const url = String(o.url || '').replace(/["\\\n\r<>]/g, '');
+  if (!/^(https:\/\/|data:image\/|fotos\/)/i.test(url)) return '';
+  const leg = o.legenda ? noEmoji(txt(o.legenda)) : '';
+  const cr = o.credito ? noEmoji(txt(o.credito)) : '';
+  return '<span class="pic"><img src="' + url + '" alt="' + esc(leg || txt(d.titulo || '')) + '" loading="lazy" decoding="async">' +
+    (leg || cr ? '<span class="cap">' + esc(leg) + (cr ? '<span class="cr">Foto: ' + esc(cr) + '</span>' : '') + '</span>' : '') + '</span>';
+}
+function buildDayBlock(d, idx) {
+  const resumo = rich(d.resumo || '');
+  const ativs = d.atividades || [];
+  const alvos = ativs.map(a => {
+    const q = buscaAtividade(a);
+    const rotulo = typeof a.consulta === 'string' && q ? q.replace(/,[^,]*$/, '') : (lugar(a.nome) || noEmoji(txt(a.nome)));
+    if (temCoord(a)) return { ll: parseFloat(a.lat) + ',' + parseFloat(a.lng), q, rotulo };
+    return q ? { q, rotulo } : null;
+  });
+  const acts = ativs.map((a, i) => {
+    const [ini, fim] = String(a.horario || '').split(/\s*[–—-]\s*/);
+    const dest = alvos[i];
+    const orig = i > 0 ? alvos[i - 1] : null;
+    // Mesmo ponto (mesmas coordenadas ou mesmo lugar) não gera rota
+    const igual = dest && orig && ((dest.ll && dest.ll === orig.ll) || (!dest.ll && dest.q === orig.q));
+    return '<li class="act"><div class="t">' + esc(ini || '') + (fim ? '<small>até ' + esc(fim) + '</small>' : '') + '</div><div>' +
+      '<h3>' + rich(a.nome || '') + '</h3>' + (a.descricao ? '<div class="d">' + rich(a.descricao) + '</div>' : '') +
+      (a.dica ? '<div class="tip">' + rich(a.dica) + '</div>' : '') +
+      (igual ? '' : navHtml(dest, orig)) + '</div></li>';
+  }).join('');
+  const moves = (d.deslocamentos || []).map(s => {
+    const plano = noEmoji(txt(s)), i = plano.indexOf(':');
+    return '<li>' + (i > 0 ? '<b>' + esc(plano.slice(0, i)) + '</b>' + esc(plano.slice(i)) : esc(plano)) + '</li>';
+  }).join('');
+  const custos = (d.custos || []).map(c => '<tr><td>' + rich(c.label) + '</td><td>' + rich(c.valor) + '</td></tr>').join('');
+  const custosHtml = custos || d.custoTotal ? '<div><div class="sub-h">Custos estimados</div><table class="costs">' + custos +
+    (d.custoTotal ? '<tr class="total"><td>Total estimado</td><td>' + rich(d.custoTotal) + '</td></tr>' : '') + '</table></div>' : '';
+  const num = d.num, aberto = idx === 0, pb = D.planoB;
+  const planoB = pb && Number(pb.dia) === Number(num)
+    ? '<div class="aviso plano-b"><h3>' + rich(pb.titulo || 'Plano B') + '</h3><p>' + rich(pb.texto || '') + '</p></div>' : '';
+  const pills = (energiaTxt(d.energia) ? '<span class="pill">' + esc(energiaTxt(d.energia)) + '</span>' : '') +
+    (d.custoTotal ? '<span class="pill tnum">' + esc(txt(d.custoTotal)) + '</span>' : '') +
+    (ativs.length ? '<span class="more">' + ativs.length + (ativs.length > 1 ? ' atividades' : ' atividade') + '</span>' : '');
+  return '<section class="day' + (aberto ? ' open' : '') + '" id="day-' + esc(num) + '" data-dia="' + esc(num) + '">' +
+    '<button type="button" class="day-h" aria-expanded="' + aberto + '" aria-controls="day-' + esc(num) + '-c"><span class="wrap">' +
+      '<span class="top"><span class="eyebrow">Dia ' + pad2(num) + '</span><span class="chev" aria-hidden="true"></span></span>' +
+      picHtml(d) +
+      '<span class="h2">' + titleHtml(d.titulo || ('Dia ' + num)) + '</span>' +
+      (resumo ? '<span class="sum">' + resumo + '</span>' : '') +
+      (pills ? '<span class="row">' + pills + '</span>' : '') +
+    '</span></button>' +
+    '<div class="day-c" id="day-' + esc(num) + '-c"' + (aberto ? '' : ' hidden') + '><div class="wrap">' +
+      (acts ? '<ol class="agenda">' + acts + '</ol>' : '') +
+      (moves || custosHtml ? '<div class="subgrid">' + (moves ? '<div><div class="sub-h">Deslocamentos</div><ul class="moves">' + moves + '</ul></div>' : '') + custosHtml + '</div>' : '') +
+      planoB +
+    '</div></div></section>';
+}
+// "Leve" → "Ritmo leve"
+function energiaTxt(e) {
+  const s = noEmoji(txt(e));
+  if (!s) return '';
+  return /^(leve|moderad|intens|tranquil|pesad|puxad)/i.test(s) ? 'Ritmo ' + s.charAt(0).toLowerCase() + s.slice(1) : s;
+}
+const diasVisiveis = () => [...document.querySelectorAll('.day:not([hidden])')];
+function setDia(sec, abrir) {
+  if (!sec) return;
+  const b = sec.querySelector('.day-h'), c = sec.querySelector('.day-c');
+  sec.classList.toggle('open', abrir); b.setAttribute('aria-expanded', abrir); c.hidden = !abrir;
+  atualizarBotaoTodos();
+}
+function atualizarBotaoTodos() {
+  const dias = diasVisiveis();
+  document.getElementById('toggle-all').textContent =
+    dias.length && dias.every(x => x.classList.contains('open')) ? 'Fechar todos os dias' : 'Abrir todos os dias';
+}
+function renderDias() {
+  if (!(D.dias || []).length) return;
+  document.getElementById('timeline').innerHTML = D.dias.map(buildDayBlock).join('');
+  document.getElementById('roteiro').hidden = false;
+  document.querySelectorAll('.day-h').forEach(b => b.addEventListener('click', () => {
+    const sec = b.closest('.day'); setDia(sec, !sec.classList.contains('open'));
+  }));
+  document.getElementById('toggle-all').addEventListener('click', () => {
+    const dias = diasVisiveis();
+    const abrir = !dias.every(x => x.classList.contains('open'));
+    dias.forEach(x => setDia(x, abrir));
+  });
+  document.getElementById('bar').addEventListener('click', e => {
+    const a = e.target.closest('a[href^="#day-"]'); if (!a) return;
+    setDia(document.getElementById(a.getAttribute('href').slice(1)), true);
+  });
+}
+// Destaca na barra a seção ou o dia visível
+function updateDayNav() {
+  const chips = [...document.querySelectorAll('#bar .chip')];
+  const alvos = chips.map(c => document.getElementById(c.getAttribute('href').slice(1))).filter(Boolean);
+  if (!('IntersectionObserver' in window) || !alvos.length) return;
+  const io = new IntersectionObserver(es => es.forEach(e => {
+    if (!e.isIntersecting) return;
+    chips.forEach(c => c.classList.toggle('on', c.getAttribute('href') === '#' + e.target.id));
+    const on = chips.find(c => c.classList.contains('on'));
+    const bar = document.querySelector('#bar');
+    if (on && bar) bar.scrollTo({ left: on.offsetLeft - bar.clientWidth / 2 + on.clientWidth / 2, behavior: 'smooth' });
+  }), { rootMargin: '-30% 0px -65% 0px' });
+  alvos.forEach(s => io.observe(s));
+}
+
+/* ── Duração (3, 5, 7 dias…) ─────────────────────────────────────────── */
+// Os dias são cumulativos: a versão N mostra os dias 1 a N. Tudo é montado
+// uma vez e a troca só esconde ou mostra, então o que estava aberto continua.
+function aplicarVersao(n) {
+  versao = n;
+  document.querySelectorAll('[data-dia]').forEach(el => { el.hidden = Number(el.dataset.dia) > n; });
+  document.querySelectorAll('[data-versao]').forEach(b => b.setAttribute('aria-pressed', Number(b.dataset.versao) === n));
+  const v = (D.versoes || []).find(x => Number(x.dias) === n);
+  if (v) document.getElementById('dur-tx').innerHTML = (v.texto ? '<span>' + rich(v.texto) + '</span>' : '') +
+    (v.ingressos ? '<span><b>Ingressos:</b> ' + rich(v.ingressos).replace(/^A partir/, 'a partir') + '</span>' : '');
+  const dt = document.getElementById('dica-tres');
+  dt.hidden = !(D.dicaTres && n === 3);
+  if (D.dicaTres) dt.innerHTML = rich(D.dicaTres);
+  atualizarBotaoTodos();
+}
+function trocarVersao(n, pelaBarra) {
+  if (n === versao) return;
+  // Pela barra fixa, o trecho que está sendo lido não pode sair do lugar
+  const limite = 80;
+  const ref = pelaBarra ? [...document.querySelectorAll('main section, .days-intro')].find(x => x.offsetParent && x.getBoundingClientRect().bottom > limite) : null;
+  const antes = ref ? ref.getBoundingClientRect().top : 0;
+  aplicarVersao(n);
+  if (ref) {
+    const alvo = ref.offsetParent ? ref : diasVisiveis().pop();
+    const topo = ref.offsetParent ? antes : limite - 14;
+    if (alvo) scrollBy({ top: alvo.getBoundingClientRect().top - topo, behavior: 'instant' });
+  }
+  try {
+    const u = new URL(location.href);
+    u.searchParams.set('dias', n);
+    const h = u.hash.match(/^#day-(\d+)$/);
+    if (h && Number(h[1]) > n) u.hash = '';
+    history.replaceState(null, '', u);
+  } catch (e) { /* endereço sem suporte a histórico: a troca funciona igual */ }
+}
+function renderVersoes() {
+  const vs = (D.versoes || []).map(v => Number(v.dias));
+  const total = Math.max(0, ...(D.dias || []).map(d => Number(d.num)));
+  if (!vs.length) { aplicarVersao(total); return; }
+  const op = vs.map(n => '<button type="button" data-versao="' + n + '" aria-pressed="false"><b>' + n + '</b>' + (n > 1 ? 'dias' : 'dia') + '</button>').join('');
+  const cx = document.getElementById('dur-op'), mini = document.getElementById('mini'), dur = document.getElementById('duracao');
+  cx.innerHTML = op; mini.innerHTML = op; dur.hidden = false;
+  [cx, mini].forEach(g => g.addEventListener('click', e => {
+    const b = e.target.closest('[data-versao]');
+    if (b) trocarVersao(Number(b.dataset.versao), g === mini);
+  }));
+  // Na barra, o seletor aparece quando o principal sai da tela
+  if ('IntersectionObserver' in window) new IntersectionObserver(es => es.forEach(e => {
+    mini.hidden = e.isIntersecting || e.boundingClientRect.top > 0;
+  })).observe(dur);
+  else mini.hidden = false;
+  // ?dias=5 abre direto na versão; #day-6 sozinho escolhe a menor versão que tem o dia
+  const pedido = Number(new URLSearchParams(location.search).get('dias'));
+  const h = location.hash.match(/^#day-(\d+)$/);
+  aplicarVersao(vs.includes(pedido) ? pedido : (h && vs.find(n => n >= Number(h[1]))) || vs[0]);
+  if (h) {
+    const sec = document.getElementById('day-' + h[1]);
+    if (sec && !sec.hidden) { setDia(sec, true); setTimeout(() => sec.scrollIntoView({ block: 'start' }), 50); }
+  }
+}
+
+/* ── Blocos finais e rodapé ──────────────────────────────────────────── */
+function renderFinal() {
+  const $ = id => document.getElementById(id);
+  if (D.milhas) {
+    $('milhas-t').innerHTML = titleHtml(D.milhas.titulo).replace('<em class="g">', '<em>');
+    $('milhas-x').innerHTML = rich(D.milhas.texto);
+    $('milhas').hidden = false;
+  }
+  if (D.cta && /^https?:\/\//i.test(D.cta.url || '')) {
+    $('cta-t').innerHTML = titleHtml(D.cta.titulo);
+    $('cta-x').innerHTML = rich(D.cta.texto);
+    $('cta-b').textContent = noEmoji(txt(D.cta.botao));
+    $('cta-b').href = D.cta.url;
+    $('cta').hidden = false;
+  }
+  $('footer-note').textContent = noEmoji(txt(D.footerNote || ''));
+  const cr = (D.heroCredito ? [['Capa', D.heroCredito, D.heroCreditoUrl]] : [])
+    .concat((D.dias || []).filter(d => d.imagem && d.imagem.credito).map(d => ['Dia ' + d.num, d.imagem.credito, d.imagem.creditoUrl]));
+  if (cr.length) {
+    $('creditos').innerHTML = '<b>Créditos das fotos</b><ul>' + cr.map(([a, b, u]) => '<li>' + esc(a) + ': ' + (u ? '<a href="' + esc(u) + '" target="_blank" rel="noopener">' + esc(noEmoji(txt(b))) + '</a>' : esc(noEmoji(txt(b)))) + '</li>').join('') + '</ul>';
+    $('creditos').hidden = false;
+  }
+}
+
+/* ── Montagem da página ──────────────────────────────────────────────── */
+D = ROTEIRO_DATA || {};
+renderCapa();
+renderBarra();
+renderVisao();
+renderServicos();
+renderDias();
+renderVersoes();
+renderFinal();
+updateDayNav();
+</script>
+</body>
+</html>
