@@ -169,7 +169,7 @@ TeamRausch, financas e castanheiras são ISOLADOS (serviços, tokens e dados pr�
 - Membros e dados do membro: `/membros/*`, `/perfis/*`, `/milhas/*`, `/cartoes/*`, `/assinaturas/*`, `/compras/desejos{,/aviso}`.
 - IA: `/ia/{extrair-reserva,reclamacao,roteiro-chat,roteiro-extrair}` (modelo `claude-sonnet-4-6`).
 - Concierge: `/concierge/{reservas,viagens,demandas,clientes,clientes-perfil,ds160,cfg,modelos,msgs-enviadas}` (GET/POST), `cadastro`, `ds160/status`, `pendentes{,/aprovar}`, `portal{,/tema}`, `alerta` (POST/DELETE), `alertas`, `alerta/disparar`, `lembretes/checar`, `agendamento` (POST/DELETE), `agendamentos{,/checar}`, `arquivo{,/:reservaId,/:reservaId/:idx}`.
-- Roteiros: `/roteiros/{publicar,meus,dados,doc-upload,doc-meta}`.
+- Roteiros: `/roteiros/{publicar,meus,dados,doc,doc-upload,doc-meta}` (`GET /roteiros/doc?slug=&arquivo=` serve o anexo do repo privado; `doc`, `doc-upload` e `doc-meta` sem login: quem tem o endereço da página abre os anexos).
 - Parceiros/lounges/cartões: `/parceiros*`, `/lounges/{buscar,sala,aeroportos}`, `/catalogo-cartoes*`, `/bandeiras`.
 - TSP/afiliados: `/tsp/planilha?sheet=` (Apps Script lido **pelo proxy** — direto dá 404 com Chrome multi-conta), `/afiliados/{comissoes,descobertas,rastreio}`.
 - Campanhas: `/campanhas{,/ativa,/status,/excluir,/contato,/midia,/midia/:arquivo}`.
@@ -317,7 +317,8 @@ Cron do GitHub está degradado (atrasa 2–4 h): disparo real vem do Railway; cr
 
 ### 4.5 `roteiros`
 - Raiz: `CNAME`, `README.md`, `CLAUDE.md`, `regras-roteiro.md` (fonte única das regras do Assistente de Roteiros — 11 perguntas uma a uma, entrega em blocos de 2 dias, estrutura de cada dia e campos do `ROTEIRO_DATA`; lido pelo proxy em `/ia/roteiro-chat` e `/ia/roteiro-extrair`, cache de 10 min, e referenciado pelo projeto do Claude; publicação e design ficam fora dele), `template/index.html`, `assets/images/`. **Sem `index.html` na raiz.**
-- Cada roteiro = pasta `<slug>/` com `index.html` autocontido, `capa.jpg` (Open Graph), `docs/*.pdf`, `docs-meta.json`.
+- Cada roteiro = pasta `<slug>/` com `index.html` autocontido e `capa.jpg` (Open Graph). O repo é **público** e só tem página e capa.
+- **Anexos no repo privado** (desde 21/12/2026): os arquivos da pasta de documentos e o `docs-meta.json` ficam em `davileles/dados/roteiros/<slug>/docs/` e `davileles/dados/roteiros/<slug>/docs-meta.json`, gravados pelo proxy (`/roteiros/doc-upload`, `/roteiros/doc-meta`, `roteiro-anexos.js`) e servidos por `GET /roteiros/doc?slug=<slug>&arquivo=<arquivo>` (`arquivo` sempre por último: a página tira a extensão do fim da URL). **Nunca voltar a gravar anexo no repo público `roteiros`.** `GET /roteiros/doc` e `/roteiros/doc-upload` seguem **sem login**: quem tem o endereço da página abre os anexos.
 - Publicação só pelo proxy (`POST /roteiros/publicar {slug, html}`), que injeta OG, sobe a capa e comita com o token do servidor.
   - Concierge: com `viagemId`, grava `slugRoteiro`, `urlRoteiro`, `roteiroPubEm` em `viagens.json` (origem do `{{link_roteiro}}`).
   - Membros: pastas `membro-<cidade>-<id5>`, registro em `roteiros-membros.json` (repo dados).
@@ -417,6 +418,7 @@ Cron do GitHub está degradado (atrasa 2–4 h): disparo real vem do Railway; cr
 ---
 
 ## 6. Riscos e pendências conhecidos (não resolvidos)
+- Anexos dos roteiros foram para `davileles/dados/roteiros/` (21/12/2026), mas o **histórico do git** do repo público `roteiros` ainda contém os anexos antigos (passaportes, bilhetes).
 - `concierge` é **público** e guarda reservas, viagens, anexos e agendamentos com dados pessoais → candidato a migrar para `davileles/dados` (como já foi feito com clientes e `roteiros-membros.json`).
 - `painel-cdv/alertas.json` ainda contém e-mail de membro (migração pendente; `coletar.js` grava via checkout).
 - Portal do concierge abre só com e-mail (sem código).

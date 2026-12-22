@@ -1572,7 +1572,7 @@ async function carregarDocsUpload(slug) {
       // Skip if card was deleted or file was explicitly removed this session
       if (_deletedCards.has(docId)) return;
       if (_deletedFiles[docId]?.has(fileId)) return;
-      const rawUrl = `https://raw.githubusercontent.com/davileles/roteiros/main/${slug}/docs/${fileName}`;
+      const rawUrl = PROXY + '/roteiros/doc?slug=' + encodeURIComponent(slug) + '&arquivo=' + encodeURIComponent(fileName);
       if (!_docsUploadados[docId]) _docsUploadados[docId] = [];
       // Avoid duplicates on re-render
       if (_docsUploadados[docId].some(x => x.fileId === fileId)) return;

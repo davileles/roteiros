@@ -740,7 +740,7 @@ async function carregarDocsUpload(slug) {
     if (fileName.startsWith('_')) return;
     const fileId = fileName.replace(/\.[^.]+$/, '');
     const docId = fileId.replace(/_\d+$/, '');
-    const rawUrl = 'https://raw.githubusercontent.com/davileles/roteiros/main/' + slug + '/docs/' + fileName;
+    const rawUrl = PROXY + '/roteiros/doc?slug=' + encodeURIComponent(slug) + '&arquivo=' + encodeURIComponent(fileName);
     if (!_docsUploadados[docId]) _docsUploadados[docId] = [];
     if (!_docsUploadados[docId].some(x => x.fileId === fileId))
       _docsUploadados[docId].push({ nome: (info && info.nome) || fileName, rawUrl, mediaType: (info && info.mediaType) || '', fileId });

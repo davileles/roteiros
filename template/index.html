@@ -628,8 +628,8 @@ function updateDayNav() {
 }
 
 /* ════════════════════════════════════════════════════════════════════
-   Pasta de documentos — anexos salvos via proxy (docs-meta.json no
-   repositório roteiros). Mesmas rotas e mesmo formato dos modelos
+   Pasta de documentos — anexos salvos via proxy no repositório
+   privado de dados (nunca no roteiros, que é público). Mesmas rotas e mesmo formato dos modelos
    anteriores: /roteiros/doc-upload (GET/POST/DELETE) e /roteiros/doc-meta.
    ════════════════════════════════════════════════════════════════════ */
 const PROXY = 'https://cdv-proxy-production.up.railway.app';
@@ -723,7 +723,7 @@ async function carregarDocsUpload(slug) {
     if (fileName.startsWith('_')) return;
     const fileId = fileName.replace(/\.[^.]+$/, '');
     const docId = fileId.replace(/_\d+$/, '');
-    const rawUrl = 'https://raw.githubusercontent.com/davileles/roteiros/main/' + slug + '/docs/' + fileName;
+    const rawUrl = PROXY + '/roteiros/doc?slug=' + encodeURIComponent(slug) + '&arquivo=' + encodeURIComponent(fileName);
     if (!_docsUploadados[docId]) _docsUploadados[docId] = [];
     if (!_docsUploadados[docId].some(x => x.fileId === fileId))
       _docsUploadados[docId].push({ nome: (info && info.nome) || fileName, rawUrl, mediaType: (info && info.mediaType) || '', fileId });
