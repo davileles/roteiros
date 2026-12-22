@@ -418,7 +418,7 @@ Cron do GitHub está degradado (atrasa 2–4 h): disparo real vem do Railway; cr
 ---
 
 ## 6. Riscos e pendências conhecidos (não resolvidos)
-- Anexos dos roteiros foram para `davileles/dados/roteiros/` (21/12/2026), mas o **histórico do git** do repo público `roteiros` ainda contém os anexos antigos (passaportes, bilhetes).
+- Anexos dos roteiros foram para `davileles/dados/roteiros/` (21/12/2026), e em 22/12/2026 o histórico do git do repo público `roteiros` foi reescrito sem eles (exceção única ao "nunca `push --force`", autorizada pelo Davi). Os commits antigos ainda abrem pelo hash até o suporte do GitHub limpar o cache. Clone de `roteiros` feito antes dessa data não pode ser enviado: clonar de novo.
 - `concierge` é **público** e guarda reservas, viagens, anexos e agendamentos com dados pessoais → candidato a migrar para `davileles/dados` (como já foi feito com clientes e `roteiros-membros.json`).
 - `painel-cdv/alertas.json` ainda contém e-mail de membro (migração pendente; `coletar.js` grava via checkout).
 - Portal do concierge abre só com e-mail (sem código).
